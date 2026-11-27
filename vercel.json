@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/:path*", "permanent": true }
+  ]
+}

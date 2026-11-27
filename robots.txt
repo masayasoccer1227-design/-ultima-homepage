@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ultima-homepage.vercel.app/sitemap.xml
+Sitemap: https://ultima-pos.jp/sitemap.xml
