@@ -1,5 +1,6 @@
 {
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/:path*", "permanent": true }
+    { "source": "/", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/", "permanent": true },
+    { "source": "/:path+", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/:path+", "permanent": true }
   ]
 }
