@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>menufirst｜メニュー登録だけで、QR注文・多言語メニュー・お店のホームページ【開発中】</title>
+<meta name="description" content="個人経営の飲食店向けに開発中のサービスです。メニューを一度登録すると、QR注文画面・多言語メニュー・お店のホームページ・厨房表示ができあがります。いま、無料で試していただける先行導入店を募集しています。">
+<link rel="canonical" href="https://ultima-pos.jp/menufirst/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ultima-pos.jp/menufirst/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="menufirst｜メニュー登録だけで、注文も多言語もホームページも【開発中】">
+<meta property="og:description" content="個人経営の飲食店向けに開発中のサービスです。先行導入店(パイロット店)を募集しています。">
+<meta name="theme-color" content="#d2452d">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="co-bar"><div class="container"><a href="../index.html">← 合同会社ULTIMA 事業一覧</a></div></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="ページの先頭へ">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#d2452d"/><rect x="8" y="7" width="16" height="18" rx="3" fill="#fffdf9"/><path d="M11.5 12h9M11.5 16h9M11.5 20h5.5" stroke="#d2452d" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="brand-name">menufirst</span>
+    </a>
+    <nav class="global-nav" aria-label="ページ内のメニュー">
+      <ul>
+        <li><a href="#features">できること</a></li>
+        <li><a href="#how">しくみ</a></li>
+        <li><a href="#plans">プラン</a></li>
+        <li><a href="#pilot">先行導入店の募集</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small header-cta" href="#contact">先行導入の相談</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. ヒーロー -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="badge"><span class="badge-dot" aria-hidden="true"></span>開発中・先行導入店を募集しています</p>
+        <h1 id="hero-title">メニューを<wbr>一度<wbr>登録するだけ。<br>注文も、<wbr>多言語も、<wbr>ホームページも。</h1>
+        <p class="lead"><strong>menufirst</strong>は、個人経営の飲食店のためのサービスです。メニューを 1 回登録すれば、QR 注文の画面、多言語のメニュー、お店のホームページ、厨房の注文表示が、まとめてできあがります。</p>
+        <p class="hero-note">いまは開発中で、まだ販売していません。無料で試していただけるお店を探しています。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">先行導入の相談</a>
+          <a class="btn btn-ghost" href="#features">できることを見る</a>
+        </div>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="mock-stage">
+          <!-- スマホ: QR注文の画面 -->
+          <div class="mock-phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="m-top"><span>3番席</span><span class="m-lang">日本語 ▾</span></div>
+              <div class="m-tabs"><span class="is-on">定食</span><span>ドリンク</span></div>
+              <ul class="m-list">
+                <li><span class="m-thumb t1"></span><span class="m-name">唐揚げ定食</span><span class="m-add">＋</span></li>
+                <li><span class="m-thumb t2"></span><span class="m-name">生姜焼き定食</span><span class="m-add">＋</span></li>
+                <li><span class="m-thumb t3"></span><span class="m-name">生ビール</span><span class="m-add">＋</span></li>
+                <li><span class="m-thumb t4"></span><span class="m-name">枝豆</span><span class="m-add">＋</span></li>
+              </ul>
+              <div class="m-cart">注文する(2点)</div>
+            </div>
+          </div>
+          <!-- お店のホームページ -->
+          <div class="mock-card mock-site" aria-hidden="true">
+            <div class="ms-hero"><span>食堂 さくら</span></div>
+            <div class="ms-body">
+              <span class="ms-h">お知らせ</span>
+              <span class="ms-line"></span><span class="ms-line short"></span>
+              <span class="ms-h">メニュー</span>
+              <span class="ms-row">唐揚げ定食</span><span class="ms-row">生ビール</span>
+            </div>
+          </div>
+          <!-- 厨房表示 -->
+          <div class="mock-card mock-kds" aria-hidden="true">
+            <div class="mk-head"><span class="mk-new">新規</span><span>3番席</span></div>
+            <div class="mk-item">唐揚げ定食 ×1</div>
+            <div class="mk-item">生ビール ×1</div>
+            <div class="mk-btn">受付</div>
+          </div>
+        </div>
+        <figcaption>画面イメージ(QR 注文の画面・お店のホームページ・厨房表示)。実際の画面とは異なります。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 3. できること -->
+  <section class="section section-soft" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <p class="eyebrow">できること</p>
+      <h2 id="features-title">ひとつの登録で、4 つのことができます</h2>
+      <ul class="feature-grid">
+        <li class="card feature">
+          <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="6" width="14" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="28" y="6" width="14" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="6" y="28" width="14" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="11" y="11" width="4" height="4" fill="currentColor"/><rect x="33" y="11" width="4" height="4" fill="currentColor"/><rect x="11" y="33" width="4" height="4" fill="currentColor"/><path d="M28 28h5v5h-5zM37 28h5v5M28 37h5v5M37 37h5v5h-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>QR 注文</h3>
+          <p>席ごとに QR コードを作って印刷できます。お客様はスマホで読み取るだけ。アプリもログインも要りません。</p>
+        </li>
+        <li class="card feature">
+          <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="3"/><path d="M7 24h34M24 7c-6 6-6 28 0 34M24 7c6 6 6 28 0 34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>多言語メニュー</h3>
+          <p>18 言語に対応しています。訳は自動で作られ、お店で手直しもできます。直した訳は、自動翻訳をやり直しても上書きされません。</p>
+        </li>
+        <li class="card feature">
+          <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="8" width="38" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M5 16h38" stroke="currentColor" stroke-width="3"/><circle cx="10" cy="12" r="1.6" fill="currentColor"/><circle cx="15" cy="12" r="1.6" fill="currentColor"/><path d="M12 24h24M12 30h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>お店のホームページ</h3>
+          <p>登録したメニューから、ホームページを自動で作ります。お知らせや写真などのブロックを並べ替えて組み立て、公開する前にプレビューで確かめられます。</p>
+        </li>
+        <li class="card feature">
+          <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="4" y="10" width="40" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><rect x="10" y="16" width="10" height="16" rx="2" fill="currentColor"/><rect x="24" y="16" width="14" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="24" y="26" width="14" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          <h3>厨房表示</h3>
+          <p>新しい注文が、厨房のタブレットにすぐ出ます。点滅と通知音でお知らせ。「受付」「調理開始」「提供済」とボタンで進めます。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. しくみ -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="container how-inner">
+      <div class="how-text">
+        <p class="eyebrow">しくみ</p>
+        <h2 id="how-title">もとになるのは、メニューひとつだけ</h2>
+        <p>メニュー(料理名・写真・アレルゲンなど)は、管理画面で 1 か所に登録します。QR 注文の画面も、多言語メニューも、ホームページも、厨房表示も、そのメニューを読んで表示します。だから、メニューを一度直せば、4 つすべてが同じ内容にそろいます。</p>
+      </div>
+      <figure class="how-figure">
+        <svg class="how-diagram" viewBox="0 0 360 380" role="img" aria-label="真ん中の「メニューを1回登録」から、QR注文・多言語メニュー・お店のホームページ・厨房表示の4つへ矢印がのびる図">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a8321f"/></marker>
+          </defs>
+          <g fill="none" stroke="#a8321f" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)">
+            <path d="M130 150L96 98"/>
+            <path d="M230 150L264 98"/>
+            <path d="M130 230L96 282"/>
+            <path d="M230 230L264 282"/>
+          </g>
+          <g font-size="16" font-weight="700" fill="#2a211c" text-anchor="middle">
+            <rect x="8" y="12" width="160" height="76" rx="14" fill="#fff" stroke="#eadfce" stroke-width="2"/>
+            <text x="88" y="56">QR 注文</text>
+            <rect x="192" y="12" width="160" height="76" rx="14" fill="#fff" stroke="#eadfce" stroke-width="2"/>
+            <text x="272" y="56">多言語メニュー</text>
+            <rect x="8" y="292" width="160" height="76" rx="14" fill="#fff" stroke="#eadfce" stroke-width="2"/>
+            <text x="88" y="325">お店の</text>
+            <text x="88" y="347">ホームページ</text>
+            <rect x="192" y="292" width="160" height="76" rx="14" fill="#fff" stroke="#eadfce" stroke-width="2"/>
+            <text x="272" y="336">厨房表示</text>
+          </g>
+          <rect x="80" y="140" width="200" height="100" rx="20" fill="#a8321f"/>
+          <rect x="108" y="160" width="22" height="28" rx="4" fill="#fffdf9"/>
+          <path d="M113 168h12M113 174h12M113 180h8" stroke="#a8321f" stroke-width="2" stroke-linecap="round"/>
+          <text x="200" y="181" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">メニューを</text>
+          <text x="180" y="222" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">1 回登録</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. 対応言語 -->
+  <section class="section section-soft" id="languages" aria-labelledby="languages-title">
+    <div class="container">
+      <p class="eyebrow">対応言語</p>
+      <h2 id="languages-title">日本語を含めて 18 言語</h2>
+      <p>メニューは日本語で登録します。どの言語を出すかは、お店が選べます。はじめは日本語・英語・中国語(簡体字・繁体字)・韓国語の 5 つがオンになっています。</p>
+      <ul class="chips" aria-label="対応している 18 言語">
+        <li class="chip chip-source">日本語</li>
+        <li class="chip">英語</li>
+        <li class="chip">中国語(簡体字)</li>
+        <li class="chip">中国語(繁体字)</li>
+        <li class="chip">韓国語</li>
+        <li class="chip">タイ語</li>
+        <li class="chip">ベトナム語</li>
+        <li class="chip">インドネシア語</li>
+        <li class="chip">マレー語</li>
+        <li class="chip">フィリピノ語</li>
+        <li class="chip">フランス語</li>
+        <li class="chip">ドイツ語</li>
+        <li class="chip">スペイン語</li>
+        <li class="chip">イタリア語</li>
+        <li class="chip">ポルトガル語</li>
+        <li class="chip">ロシア語</li>
+        <li class="chip">アラビア語</li>
+        <li class="chip">ヒンディー語</li>
+      </ul>
+      <p class="small-note">訳は自動で作られます(AI による自動翻訳)。気になるところは、お店で手直しできます。</p>
+    </div>
+  </section>
+
+  <!-- 6. プラン -->
+  <section class="section" id="plans" aria-labelledby="plans-title">
+    <div class="container">
+      <p class="eyebrow">プラン</p>
+      <h2 id="plans-title">3 つのプランを予定しています</h2>
+      <p class="price-note"><strong>料金は準備中です。</strong></p>
+      <div class="plan-grid">
+        <article class="card plan">
+          <h3>ホームページプラン</h3>
+          <p class="plan-summary">お店のホームページだけを使うプランです。</p>
+          <ul class="checklist">
+            <li>メニューから作るお店のホームページ(多言語)</li>
+          </ul>
+          <p class="plan-off">QR 注文と厨房表示は使えません。</p>
+        </article>
+        <article class="card plan">
+          <h3>まるごとプラン</h3>
+          <p class="plan-summary">ホームページに、注文の機能が加わります。</p>
+          <ul class="checklist">
+            <li>お店のホームページ(多言語)</li>
+            <li>QR 注文(多言語メニュー)</li>
+            <li>厨房表示</li>
+            <li>席ごとに、まだお会計していない注文をまとめて確認</li>
+            <li>席の注文をまとめて「会計済」にする</li>
+          </ul>
+        </article>
+        <article class="card plan">
+          <h3>まるごとプラス</h3>
+          <p class="plan-summary">まるごとプランに、金額つきの会計の機能が加わります。</p>
+          <ul class="checklist">
+            <li>お店のホームページ(多言語)</li>
+            <li>QR 注文(多言語メニュー)</li>
+            <li>厨房表示</li>
+            <li>席ごとの伝票(金額・税率ごとの内訳)</li>
+            <li>人数で割る計算、お預かりとお釣りの計算</li>
+            <li>支払い方法の記録、本日の会計の一覧と取り消し</li>
+          </ul>
+        </article>
+      </div>
+      <p class="small-note">「会計」は厨房表示の中で、注文の合計やお釣りを確かめるための機能です。お客様のスマホでの支払い(決済)には、まだ対応していません。</p>
+    </div>
+  </section>
+
+  <!-- 7. いまの状況 -->
+  <section class="section section-soft" id="status" aria-labelledby="status-title">
+    <div class="container">
+      <p class="eyebrow">いまの状況</p>
+      <h2 id="status-title">開発中です。正直にお伝えします</h2>
+      <div class="status-grid">
+        <div class="card status status-done">
+          <h3>できていること</h3>
+          <ul>
+            <li>管理画面でのメニュー登録(写真・アレルゲンなど)と自動翻訳・手直し</li>
+            <li>席と QR コードの作成・印刷</li>
+            <li>お客様のスマホからの QR 注文(18 言語)</li>
+            <li>厨房表示(新しい注文の点滅・通知音)</li>
+            <li>お店のホームページの自動作成と、公開前のプレビュー</li>
+            <li>厨房表示の「会計」タブ(使える内容はプランによって変わります)</li>
+          </ul>
+          <p class="small-note">開発用の環境で、メニュー登録から注文・厨房表示・ホームページまでを通して動かす確認をしました(2026 年 11 月)。新しく加えた機能には、まだ確認が済んでいないものもあります。</p>
+        </div>
+        <div class="card status status-todo">
+          <h3>これからのこと</h3>
+          <ul>
+            <li>公開テスト(インターネット上で動かす試験。準備中)</li>
+            <li>スマホやタブレットの実機での確認</li>
+            <li>お客様のスマホでの支払い(決済)への対応</li>
+            <li>本番の環境づくり</li>
+            <li>料金の決定と販売の開始</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. 先行導入店の募集 -->
+  <section class="section" id="pilot" aria-labelledby="pilot-title">
+    <div class="container">
+      <p class="eyebrow">先行導入店の募集</p>
+      <h2 id="pilot-title">一緒に育ててくださるお店を探しています</h2>
+      <p>2027 年 1〜2 月ごろから、2〜3 店に無料で使っていただく予定です(時期は変わることがあります)。</p>
+      <div class="pilot-grid">
+        <div class="card pilot-item">
+          <h3>こんなお店に</h3>
+          <p>個人経営の飲食店。</p>
+        </div>
+        <div class="card pilot-item">
+          <h3>お店にとって</h3>
+          <p>開発中のサービスを、無料で試せます。</p>
+        </div>
+        <div class="card pilot-item">
+          <h3>お願いしたいこと</h3>
+          <p>使ってみた感想や、困ったことを聞かせてください。</p>
+        </div>
+      </div>
+      <p class="small-note">開発中のため、画面や機能が変わったり、うまく動かないところが出たりすることがあります。</p>
+
+      <div class="form-wrap" id="contact">
+        <h3 class="form-title">先行導入の相談</h3>
+        <p>お気軽にご相談ください。入力は 1 分ほどで終わります。<span class="req-mark">必須</span>の項目だけ入れていただければ大丈夫です。</p>
+        <!-- 送信先: Formspree「menufirst」用フォーム(2026-12-13 設定) -->
+        <form class="contact-form" action="https://formspree.io/f/mvkragje" method="post" id="pilot-form">
+          <input type="hidden" name="_subject" value="【menufirst】先行導入のご相談">
+          <div class="field">
+            <label for="f-shop">店名 <span class="req-mark">必須</span></label>
+            <input id="f-shop" name="店舗名" type="text" required autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-name">お名前 <span class="req-mark">必須</span></label>
+            <input id="f-name" name="お名前" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="f-email">メールアドレス <span class="req-mark">必須</span></label>
+            <input id="f-email" name="email" type="email" required autocomplete="email" inputmode="email">
+          </div>
+          <div class="field">
+            <label for="f-tel">電話番号 <span class="opt-mark">任意</span></label>
+            <input id="f-tel" name="電話番号" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label for="f-type">お店の種類 <span class="opt-mark">任意</span></label>
+            <input id="f-type" name="お店の種類" type="text" aria-describedby="f-type-hint">
+            <p class="hint" id="f-type-hint">例: 居酒屋、定食屋、カフェ、ラーメン店</p>
+          </div>
+          <div class="field">
+            <label for="f-message">ご相談内容 <span class="req-mark">必須</span></label>
+            <textarea id="f-message" name="ご相談内容" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-block" type="submit">この内容で相談する</button>
+          <p class="form-notice" id="form-notice" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. よくあるご質問 -->
+  <section class="section section-soft" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <p class="eyebrow">よくあるご質問</p>
+      <h2 id="faq-title">よくあるご質問</h2>
+      <div class="faq-list">
+        <details>
+          <summary>お客様は、アプリを入れる必要がありますか?</summary>
+          <p>いいえ。席の QR コードをスマホで読み取ると、ブラウザで注文の画面が開きます。アプリのインストールも、ログインも要りません。</p>
+        </details>
+        <details>
+          <summary>お客様はスマホで支払いができますか?</summary>
+          <p>いいえ。支払い(決済)には、まだ対応していません。お会計はこれまでどおりお店で行ってください。</p>
+        </details>
+        <details>
+          <summary>自動翻訳がおかしいときは、直せますか?</summary>
+          <p>はい。管理画面で訳を手直しできます。直した訳は、あとで自動翻訳をやり直しても上書きされません。自動の訳に戻すこともできます。</p>
+        </details>
+        <details>
+          <summary>ホームページだけ使うことはできますか?</summary>
+          <p>はい。「ホームページプラン」がそれにあたります。このプランでは、QR 注文と厨房表示は使えません。</p>
+        </details>
+        <details>
+          <summary>どんな機器が必要ですか?</summary>
+          <p>お客様は、ご自身のスマホで注文します。厨房表示はタブレット(横向き)で使う前提で作っています。席の QR コードは、A4 の紙に 12 枚ずつ印刷できます。なお、スマホやタブレットの実機での確認は、これから行います。</p>
+        </details>
+        <details>
+          <summary>料金はいくらですか?</summary>
+          <p>料金は準備中です。先行導入店のみなさまには、無料で使っていただきます。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-brand">menufirst</p>
+    <dl class="operator">
+      <div><dt>運営</dt><dd>合同会社ULTIMA</dd></div>
+      <div><dt>お問い合わせ</dt><dd>お問い合わせ先は準備中です</dd></div>
+    </dl>
+    <p class="copyright"><small>&copy; 2026 合同会社ULTIMA</small></p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

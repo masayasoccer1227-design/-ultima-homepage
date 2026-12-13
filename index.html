@@ -1,1035 +1,311 @@
-<!doctype html>
-<html lang="ja">
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="google-site-verification" content="TcM5-Rw9WZzRow9923iuzkHqMw75vIVgGtSZ4kcQ5oQ" />
-<meta name="description" content="ULTIMAは、キャバクラ・ラウンジ・クラブ・スナックなど夜の接客業向けの総合店舗管理サービス（POS・給料計算・出勤管理）です。注文・売上・給料計算・出勤管理をひとつの画面で完結。複数指名の売上自動分配、キャストとスタッフの給料計算分離など、業界特有の商習慣に対応しています。">
-<meta name="keywords" content="キャバクラ,ラウンジ,クラブ,スナック,店舗管理,POSレジ,給料計算,出勤管理,売上管理,ULTIMA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合同会社ULTIMA</title>
+<meta name="description" content="合同会社ULTIMAの事業のご案内。医科クリニック向けの院内ネットワーク保守サービス、個人経営の飲食店向けに開発中の「menufirst」、夜の接客業向けの総合店舗管理サービス「ULTIMA」。">
 <link rel="canonical" href="https://ultima-pos.jp/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ultima-pos.jp/">
-<meta property="og:site_name" content="ULTIMA">
-<meta property="og:title" content="ULTIMA ― キャバクラ向け総合店舗管理サービス">
-<meta property="og:description" content="注文・売上・給料計算・出勤管理。バラバラだった夜の業務を、ひとつの画面に。スマホが使えれば、今日から始められます。">
-<meta property="og:image" content="https://ultima-pos.jp/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="合同会社ULTIMA">
+<meta property="og:title" content="合同会社ULTIMA">
+<meta property="og:description" content="合同会社ULTIMAの事業のご案内。院内ネットワーク保守サービス、開発中の「menufirst」、総合店舗管理サービス「ULTIMA」。">
 <meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ULTIMA ― キャバクラ向け総合店舗管理サービス">
-<meta name="twitter:description" content="注文・売上・給料計算・出勤管理。バラバラだった夜の業務を、ひとつの画面に。">
-<meta name="twitter:image" content="https://ultima-pos.jp/og-image.jpg">
-<title>ULTIMA ― キャバクラ向け総合店舗管理サービス｜注文・会計・給料計算・出勤管理</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- Webフォント(欧文 Outfit・和文 Zen Kaku Gothic New)。読み込めないときは styles.css の代替フォントで表示される。 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ULTIMA","alternateName":"ULTIMA 店舗管理システム","applicationCategory":"BusinessApplication","applicationSubCategory":"POS・店舗管理","operatingSystem":"Web（スマートフォン・タブレット・PCのブラウザ）","inLanguage":"ja","description":"キャバクラ・ラウンジ・クラブ・スナックなど夜の接客業向けの総合店舗管理サービス。注文・卓管理・会計・給料計算（バック率・按分）・出勤管理・売上集計をひとつの画面で行えます。","url":"https://ultima-pos.jp/","image":"https://ultima-pos.jp/og-image.jpg","featureList":["スマホ・QRからの注文","卓一覧（来店時刻・人数・指名）","会計（現金・カード）","給料計算（バック率・按分・明細保存）","出勤管理（出退勤・予約出勤・待機中人数）","売上集計（日次・月次・キャスト別）"],"offers":[{"@type":"Offer","name":"導入費","price":"30000","priceCurrency":"JPY","description":"初回のみ"},{"@type":"Offer","name":"月額","price":"40000","priceCurrency":"JPY","description":"1店舗あたり・月額"}],"provider":{"@type":"Organization","name":"ULTIMA","url":"https://ultima-pos.jp/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"パソコンやレジの専門知識がなくても使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。スマートフォンやタブレットの基本操作ができれば、特別な知識は不要です。導入時に操作方法もご案内します。"}},{"@type":"Question","name":"複数のキャストが指名された場合、売上はどう計算されますか？","acceptedAnswer":{"@type":"Answer","text":"選ばれた人数で自動的に均等分配されます。手作業で割り算する必要はありません。フリーや場内の子が飲んだ分を指名者にどれだけ還元するかも、お店ごとに比率を設定できます。"}},{"@type":"Question","name":"料金はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"導入費 30,000円、月額 40,000円の定額制です。キャストの人数や卓の数で料金は変わりません。"}},{"@type":"Question","name":"導入までどれくらいの期間がかかりますか？","acceptedAnswer":{"@type":"Answer","text":"お打ち合わせの内容にもよりますが、最短3日、基本は1週間ほどで稼働を開始いただけます。"}},{"@type":"Question","name":"キャストとスタッフで、機能に違いはありますか？","acceptedAnswer":{"@type":"Answer","text":"ご利用料金は人数にかかわらず定額です。給料計算の画面は、キャスト（歩合制）とスタッフ（時給制）で、それぞれの働き方に合わせて分かれています。"}},{"@type":"Question","name":"通信環境が悪い場合、使えなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"インターネット接続が必要なクラウド型のサービスです。安定したWi-Fi環境でのご利用をおすすめしています。"}}]},{"@context":"https://schema.org","@type":"WebSite","name":"ULTIMA","url":"https://ultima-pos.jp/","inLanguage":"ja"}]</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 </head>
 <body>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap">
-<style>
-:root{
-  --bg:#07060a; --panel:rgba(18,14,22,.82);
-  --txt:#f1ece4; --txt2:#a69d93; --mut:#5d5663;
-  --gold:#e8c98e; --gold2:#c9a15c; --cool:#9b8cc4;
-  --line:rgba(241,236,228,.14);
-  --serif:'Noto Serif JP',serif;
-  --mono:'JetBrains Mono',monospace;
-  --sans:'Noto Sans JP',sans-serif;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-html,body{overflow-x:clip}
-::selection{background:var(--gold);color:#07060a}
-a{color:inherit;text-decoration:none}
-em{font-style:normal;color:var(--gold)}
+<a class="skip-link" href="#main">本文へ移動</a>
 
-/* ---------- loader ---------- */
-#ld{position:fixed;inset:0;background:var(--bg);z-index:200;display:flex;flex-direction:column;justify-content:flex-end;padding:6vh 6vw;transition:transform .95s cubic-bezier(.76,0,.24,1)}
-#ld .lrow{display:flex;align-items:flex-end;justify-content:space-between}
-#ld .lw{font-family:var(--serif);font-weight:900;font-style:italic;font-size:clamp(56px,10vw,140px);line-height:.9}
-#ld .ln{font-family:var(--mono);font-size:clamp(30px,6vw,76px);color:var(--gold)}
-#ld .lbar{height:1px;background:var(--line);margin-top:4vh;position:relative;overflow:hidden}
-#ld .lbar i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left}
-html.loaded #ld{transform:translateY(-101%);pointer-events:none}
-
-/* ---------- hud / progress ---------- */
-#pbar{position:fixed;top:0;left:0;right:0;height:2px;z-index:150;background:transparent}
-#pbar i{display:block;height:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
-#hud{position:fixed;left:6vw;bottom:3.6vh;z-index:120;font-family:var(--mono);font-size:10px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase;display:flex;gap:18px;mix-blend-mode:difference}
-#hud b{color:var(--gold);font-weight:400}
-@media (max-width:760px){#hud{left:5vw;bottom:2.4vh}}
-
-/* ---------- cursor ---------- */
-#cur{position:fixed;left:0;top:0;width:9px;height:9px;background:var(--gold);z-index:300;pointer-events:none;transform:translate(-50%,-50%);transition:width .25s,height .25s}
-#curR{position:fixed;left:0;top:0;width:38px;height:38px;border:1px solid rgba(232,201,142,.5);z-index:299;pointer-events:none;transform:translate(-50%,-50%);transition:width .3s,height .3s,border-color .3s}
-html.curbig #cur{width:4px;height:4px}
-html.curbig #curR{width:70px;height:70px;border-color:var(--gold)}
-#cur,#curR{display:none} /* custom cursor removed: normal pointer */
-
-/* ---------- header ---------- */
-header{position:fixed;inset:0 0 auto 0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:16px 6vw;mix-blend-mode:difference}
-.brand{font-family:var(--serif);font-style:italic;font-weight:700;font-size:26px}
-nav{display:flex;align-items:center;gap:32px}
-nav .nl{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--txt2);position:relative;padding:4px 0}
-nav .nl::after{content:'';position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.76,0,.24,1)}
-nav .nl:hover::after{transform:scaleX(1);transform-origin:left}
-.hcta{font-family:var(--mono);font-size:12px;letter-spacing:.2em;border:1px solid var(--txt);color:var(--txt);padding:11px 22px;transition:background .3s,color .3s}
-.hcta:hover{background:var(--txt);color:#07060a}
-@media (max-width:760px){nav .nl{display:none}}
-
-/* ---------- canvas ---------- */
-#field{position:fixed;inset:0;z-index:0;display:block}
-
-/* ---------- hero ---------- */
-.hero{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 6vw 9vh}
-.kick{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--txt2);margin-bottom:3.5vh}
-.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(56px,10.4vw,170px);line-height:1;letter-spacing:-.02em;mix-blend-mode:difference;will-change:transform}
-.hero h1 .row{display:block;overflow:hidden}
-.hero h1 .ch{display:inline-block;transform:translateY(118%) rotate(7deg);transition:transform 1s cubic-bezier(.76,0,.24,1);transition-delay:calc(var(--i)*70ms)}
-html.loaded .hero h1 .ch{transform:none}
-.hero h1 .ch:hover{transform:translateY(-4%)}
-.hsub{margin-top:4vh;color:var(--txt2);font-size:clamp(13px,1.5vw,16px);line-height:2;max-width:30em}
-.hint{margin-top:3vh;font-family:var(--mono);font-size:10px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase;display:flex;align-items:center;gap:12px}
-.hint i{display:block;width:7px;height:7px;background:var(--cool);animation:bl 2.2s infinite}
-@keyframes bl{0%,100%{opacity:.25}50%{opacity:1}}
-.cue{position:absolute;right:6vw;bottom:8vh;font-family:var(--mono);font-size:10px;letter-spacing:.34em;color:var(--mut);writing-mode:vertical-rl;text-transform:uppercase}
-
-/* ---------- statement ---------- */
-.stmt{position:relative;z-index:2;padding:34vh 6vw;will-change:transform}
-.stmt .line{position:relative;display:block;font-family:var(--serif);font-weight:900;line-height:1.32;color:transparent;-webkit-text-stroke:1px rgba(241,236,228,.32);margin:3vh 0;white-space:nowrap;will-change:transform}
-.stmt .s1{font-size:clamp(26px,4.7vw,72px)}
-.stmt .s2{font-size:clamp(30px,6.8vw,102px)}
-.stmt .s3{font-size:clamp(34px,9.2vw,138px)}
-.stmt .line b{position:absolute;inset:0;color:var(--txt);-webkit-text-stroke:0;font-weight:inherit;clip-path:inset(0 100% 0 0)}
-@media (max-width:760px){.stmt .line{white-space:normal;word-break:keep-all;overflow-wrap:anywhere;font-size:clamp(24px,7.4vw,40px);line-height:1.4}
-  .hero h1{font-size:clamp(38px,10.4vw,64px);letter-spacing:-.03em;line-height:1.08}
-  .hhead,#features .wh,#pricing .th{flex-direction:column;align-items:flex-start;gap:1.2vh}}
-
-/* ---------- pinned horizontal ---------- */
-.hwrap{position:relative;z-index:2;height:380vh}
-.hstick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
-.hhead{padding:0 6vw 4vh;display:flex;align-items:baseline;justify-content:space-between}
-.hhead .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-.hhead h2{font-family:var(--serif);font-weight:900;font-size:clamp(32px,5vw,64px)}
-.hbar{height:1px;background:var(--line);margin:0 6vw 5vh;position:relative}
-.hbar i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left}
-.htrack{display:flex;gap:5vw;padding:0 6vw;will-change:transform}
-.panel{flex:0 0 66vw;max-width:720px;min-height:50vh;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6vh 3.4vw 5vh;position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.pnum{font-family:var(--mono);font-size:clamp(80px,17vh,170px);line-height:.9;color:transparent;-webkit-text-stroke:1px var(--mut);will-change:transform}
-.ptt{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.2vw,52px);margin:3vh 0 1.6vh}
-.ptx{color:var(--txt2);line-height:2;font-size:clamp(13px,1.5vw,15px);max-width:30em}
-.ptag{position:absolute;top:5vh;right:2.6vw;writing-mode:vertical-rl;font-family:var(--mono);font-size:10px;letter-spacing:.34em;color:var(--mut);text-transform:uppercase}
-.plist{list-style:none;margin-top:3vh}
-.plist li{display:flex;gap:1.4em;align-items:baseline;padding:1.25vh 0;border-top:1px solid var(--line);font-size:clamp(12px,1.3vw,15px);color:var(--txt2);line-height:1.8}
-.plist li b{font-family:var(--mono);font-weight:400;font-size:10px;color:var(--gold);letter-spacing:.18em}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:2.6vh}
-.chips span{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--mut);border:1px solid var(--line);padding:5px 11px;text-transform:uppercase}
-.panel::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.76,0,.24,1) .15s}
-.panel.on::after{transform:scaleX(1)}
-@media (max-width:760px){
-  .hwrap{height:auto}
-  .hstick{position:static;height:auto;overflow:visible;padding:16vh 0 4vh}
-  .htrack{flex-direction:column;gap:6vh;transform:none !important}
-  .panel{flex:auto;width:auto;min-height:auto;padding:5.5vh 7vw}
-}
-
-/* ---------- work rows ---------- */
-#features{position:relative;z-index:2;padding:18vh 0 12vh}
-#features .wh{padding:0 6vw 5vh;display:flex;align-items:baseline;justify-content:space-between}
-#features .wh .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-#features .wlead{font-family:var(--sans);font-size:14px;color:var(--txt2);max-width:30em;margin-top:1em;line-height:1.9}
-#features .wh h2{font-family:var(--serif);font-weight:900;font-size:clamp(32px,5vw,64px)}
-.wlist{will-change:transform}
-.row2{position:relative;display:flex;align-items:center;gap:4vw;padding:4.2vh 6vw;border-top:1px solid var(--line);overflow:hidden}
-.row2:last-of-type{border-bottom:1px solid var(--line)}
-.row2::before{content:'';position:absolute;inset:0;background:var(--gold);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.76,0,.24,1)}
-.row2:hover::before{transform:scaleY(1)}
-.row2 .rno{position:relative;font-family:var(--mono);font-size:12px;color:var(--mut);transition:color .3s}
-.row2 .rt{position:relative;font-family:var(--serif);font-weight:900;font-size:clamp(28px,4.4vw,60px);line-height:1.1;transition:color .3s,transform .5s cubic-bezier(.76,0,.24,1)}
-.row2 .rmid{position:relative;transition:transform .5s cubic-bezier(.76,0,.24,1)}
-.row2 .rd{font-family:var(--sans);font-size:14px;color:var(--txt2);line-height:1.9;max-width:34em;margin-top:.6em;transition:color .3s}
-.row2 .rright{position:relative;margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.row2 .rtags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
-.row2 .rtags span{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--mut);border:1px solid var(--line);padding:5px 11px;text-transform:none;transition:color .3s,border-color .3s}
-.row2:hover .rd,.row2:hover .rtags span{color:rgba(7,6,10,.75)}
-.row2:hover .rtags span{border-color:rgba(7,6,10,.35)}
-@media(max-width:760px){.row2{flex-wrap:wrap;align-items:flex-start}.row2 .rmid{flex:1 1 70%}.row2 .rright{margin-left:0;width:100%;align-items:flex-start}.row2 .ren{display:none}.row2 .rtags{justify-content:flex-start}}
-.row2 .ren{position:relative;font-family:var(--mono);font-size:10px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase;transition:color .3s}
-.row2 .rar{position:relative;font-size:clamp(22px,3.4vw,40px);transform:translateX(-12px);opacity:0;transition:transform .5s,opacity .5s;color:#07060a}
-.row2:hover .rt{color:#07060a}
-.row2:hover .rmid{transform:translateX(1.6vw)}
-.row2:hover .rno,.row2:hover .ren{color:rgba(7,6,10,.7)}
-.row2:hover .rar{transform:none;opacity:1}
-
-/* floating preview */
-#prev{position:fixed;left:0;top:0;width:230px;height:150px;z-index:90;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
-#prev.show{opacity:1}
-#prev .pvs{height:500%;transition:transform .55s cubic-bezier(.76,0,.24,1)}
-#prev .pv{height:150px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:900;font-size:64px;color:rgba(7,6,10,.8)}
-#prev .pv:nth-child(1){background:repeating-radial-gradient(circle at 30% 40%,#e8c98e 0 2px,#1d1626 2px 16px)}
-#prev .pv:nth-child(2){background:conic-gradient(from .2turn,#e8c98e,#9b8cc4,#1d1626,#e8c98e)}
-#prev .pv:nth-child(3){background:repeating-linear-gradient(45deg,#e8c98e 0 10px,#07060a 10px 22px)}
-#prev .pv:nth-child(4){background:linear-gradient(#1d1626,#1d1626),repeating-linear-gradient(90deg,rgba(155,140,196,.6) 0 1px,transparent 1px 18px),repeating-linear-gradient(0deg,rgba(155,140,196,.6) 0 1px,transparent 1px 18px);background-blend-mode:screen;color:var(--gold)}
-#prev .pv:nth-child(5){background:repeating-linear-gradient(0deg,#c9a15c 0 3px,#07060a 3px 14px),linear-gradient(90deg,#9b8cc4,#07060a);background-blend-mode:multiply}
-#prev{display:none} /* floating preview tile removed */
-
-/* ---------- tools ---------- */
-#pricing{position:relative;z-index:2;padding:14vh 6vw 16vh}
-#pricing .th{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6vh}
-#pricing .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-#pricing h2{font-family:var(--serif);font-weight:900;font-size:clamp(32px,5vw,64px)}
-.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4vw}
-.tcard{position:relative;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6vh 2.2vw 5vh;min-height:44vh;overflow:hidden;transform-style:preserve-3d;will-change:transform;display:flex;flex-direction:column}
-.tcard .sheen{position:absolute;inset:0;background:radial-gradient(440px circle at var(--mx,50%) var(--my,50%),rgba(232,201,142,.16),transparent 62%);opacity:0;transition:opacity .35s;pointer-events:none}
-.tcard:hover .sheen{opacity:1}
-.tcard .ttag{font-family:var(--mono);font-size:10px;letter-spacing:.26em;color:var(--mut);text-transform:uppercase}
-.tcard .ttl{font-family:var(--serif);font-weight:900;font-size:clamp(26px,2.6vw,38px);margin:2.6vh 0 1.4vh}
-.tcard .td{color:var(--txt2);line-height:2;font-size:13px;max-width:26em}
-.tcard .gl{position:absolute;right:-2vw;bottom:-7vh;font-family:var(--serif);font-weight:900;font-size:clamp(150px,17vw,280px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(241,236,228,.1);pointer-events:none}
-@media (max-width:980px){.tgrid{grid-template-columns:1fr}.tcard{min-height:auto;padding:6vh 7vw}}
-
-/* ---------- profile ---------- */
-#support{position:relative;z-index:2;padding:14vh 6vw;border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(7,6,10,.93),rgba(7,6,10,.97))}
-.pgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:start}
-#support .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-.pname{font-family:var(--serif);font-weight:900;font-size:clamp(30px,3.6vw,54px);margin-top:2.5vh;line-height:1.25;white-space:nowrap}
-@media (max-width:760px){.pname{white-space:normal;font-size:clamp(28px,7.6vw,40px)}}
-.prole{font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--txt2);margin-top:1.6vh;text-transform:uppercase}
-.pbio{color:var(--txt2);line-height:2.3;font-size:clamp(13px,1.5vw,15px);border-left:1px solid var(--gold);padding-left:2.4vw}
-.pbio p+p{margin-top:2.2vh}
-.px{display:inline-block;margin-top:3.2vh;font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--cool);border-bottom:1px solid var(--cool);padding-bottom:4px}
-@media (max-width:760px){.pgrid{grid-template-columns:1fr;gap:5vh}.pbio{padding-left:6vw}}
-
-/* ---------- contact ---------- */
-#contact{position:relative;z-index:2;padding:30vh 6vw 26vh;text-align:center}
-#contact .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-#contact h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,9vw,140px);line-height:1.25;margin-top:3vh;mix-blend-mode:difference}
-.mega{display:inline-block;margin-top:7vh;border:1px solid var(--gold);color:var(--gold);font-family:var(--mono);font-size:clamp(14px,2vw,21px);letter-spacing:.14em;padding:3.4vh 4.4vw;transition:background .3s,color .3s;will-change:transform;background:rgba(7,6,10,.5)}
-.mega:hover{background:var(--gold);color:#07060a}
-.xnote{display:block;margin-top:2.6vh;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--mut)}
-
-/* ---------- footer ---------- */
-footer{position:relative;z-index:2;padding:8vh 6vw 5vh;overflow:hidden}
-.flogo{font-family:var(--serif);font-weight:900;font-style:italic;font-size:clamp(72px,17vw,290px);line-height:.85;color:transparent;-webkit-text-stroke:1.5px rgba(241,236,228,.22);transition:color .6s;cursor:default;text-align:center;will-change:transform}
-footer:hover .flogo{color:var(--txt)}
-.fmeta{display:flex;justify-content:space-between;gap:3vw;flex-wrap:wrap;margin-top:5vh;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--mut);text-transform:uppercase}
-.fmeta .bn{text-transform:none}
-.fmeta a{color:var(--txt2)}
-
-/* ---------- reveal ---------- */
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.about{position:relative;z-index:2;padding:10vh 6vw 8vh;background:linear-gradient(180deg,rgba(7,6,10,.0),rgba(7,6,10,.94) 12%,rgba(7,6,10,.94) 88%,rgba(7,6,10,0))}
-.about .in{max-width:1100px}
-.about .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-.about h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,3.4vw,44px);margin:2vh 0 3vh;line-height:1.3}
-.about .cols{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
-.about p{color:var(--txt2);font-size:clamp(13px,1.4vw,15px);line-height:2.1}
-.about p+p{margin-top:1.6vh}
-.about strong{color:var(--txt);font-weight:600}
-@media (max-width:760px){.about .cols{grid-template-columns:1fr;gap:2vh}}
-.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s cubic-bezier(.22,1,.36,1)}
-.rv.on{opacity:1;transform:none}
-
-@media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation:none !important;transition:none !important}
-  html{scroll-behavior:auto}
-  #ld,#prev{display:none}
-  .hero h1 .ch{transform:none}
-  .rv{opacity:1;transform:none}
-  .stmt .line b{clip-path:inset(0 0 0 0)}
-  .hwrap{height:auto}
-  .hstick{position:static;height:auto}
-  .htrack{flex-direction:column;transform:none !important}
-}
-
-.biz{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-top:5vh}
-.biz .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
-.biz .chips{margin-top:0}
-.pbio ul{list-style:none;margin-top:2.2vh}
-.pbio li{padding:1vh 0;border-top:1px solid var(--line)}
-.pbio li::before{content:'— ';color:var(--gold)}
-.ssub{margin-top:2.2vh;font-family:var(--serif);font-weight:700;font-size:clamp(18px,2vw,24px);color:var(--txt)}
-.faq{margin-top:4vh}
-.faq h3{font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase;margin-bottom:1.6vh}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:2vh 0;color:var(--txt);font-size:clamp(13px,1.5vw,15px);line-height:1.8;display:flex;gap:1em}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary b{font-family:var(--mono);font-weight:400;color:var(--gold)}
-.faq details p{padding:0 0 2.2vh 2em;color:var(--txt2);line-height:2;font-size:13px}
-
-</style>
-
-<div id="ld" aria-hidden="true">
-  <div class="lrow"><div class="lw">ULTIMA</div><div class="ln"><span id="ldn">0</span></div></div>
-  <div class="lbar"><i id="ldb"></i></div>
-</div>
-<div id="pbar"><i id="pbi"></i></div>
-<div id="hud"><span>sys — <b id="hudn">chaos</b></span><span><b id="hudp">000</b>%</span></div>
-<div id="cur" aria-hidden="true"></div><div id="curR" aria-hidden="true"></div>
-<div id="prev" aria-hidden="true"><div class="pvs" id="pvs">
-  <div class="pv">注</div><div class="pv">会</div><div class="pv">給</div><div class="pv">勤</div><div class="pv">売</div>
-</div></div>
-
-<header>
-  <a class="brand" href="#top">ULTIMA</a>
-  <nav>
-    <a class="nl" href="#night">One night</a>
-    <a class="nl" href="#features">Features</a>
-    <a class="nl" href="#pricing">Pricing</a>
-    <a class="nl" href="#support">Support</a>
-    <a class="hcta" href="document-request.html">資料請求</a>
-  </nav>
+<!-- 1. ヘッダー -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="合同会社ULTIMA ページの先頭へ">ULTIMA</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle-bars" aria-hidden="true"><i></i><i></i></span>
+      <span class="menu-toggle-label">メニュー</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="ページ内メニュー">
+      <ul>
+        <li><a href="#business">事業一覧</a></li>
+        <li><a href="#biz-clinic">院内ネットワーク保守</a></li>
+        <li><a href="#biz-menu">menufirst</a></li>
+        <li><a href="#biz-pos">ULTIMA</a></li>
+      </ul>
+      <a class="btn-pill btn-contact" href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
 </header>
 
-<canvas id="field" aria-hidden="true"></canvas>
+<main id="main">
 
-<section class="hero" id="top" data-hud="chaos">
-  <p class="kick">ULTIMA — キャバクラ向け総合店舗管理サービス</p>
-  <h1 id="h1"><span class="sr">キャバクラ向け店舗管理システム ULTIMA ― </span>
-    <span class="row"><span class="ch" style="--i:0">伝</span><span class="ch" style="--i:1">票</span><span class="ch" style="--i:2">と</span><span class="ch" style="--i:3">電</span><span class="ch" style="--i:4">卓</span><span class="ch" style="--i:5">、</span></span>
-    <span class="row"><span class="ch" style="--i:6"><em>卒</em></span><span class="ch" style="--i:7"><em>業</em></span><span class="ch" style="--i:8">し</span><span class="ch" style="--i:9">ま</span><span class="ch" style="--i:10">せ</span><span class="ch" style="--i:11">ん</span><span class="ch" style="--i:12">か</span><span class="ch" style="--i:13">。</span></span>
-  </h1>
-  <p class="hsub">注文・売上・給料計算・出勤管理。バラバラだった夜の業務を、ひとつの画面に。スマホが使えれば、今日から始められます。</p>
-  <p class="hint"><i></i>drag to rotate — tap to ripple</p>
-  <p class="cue">scroll</p>
-</section>
-
-<section class="stmt" id="stmt" data-hud="statement">
-  <span class="line s1" data-dx="1">紙の伝票は、<wbr>もう要りません。<b>紙の伝票は、<wbr>もう<em>要りません</em>。</b></span>
-  <span class="line s2" data-dx="-1">電卓の打ち直しより、<b>電卓の打ち直しより、</b></span>
-  <span class="line s3" data-dx="1">一夜を、<wbr>ひとつの画面に。<b>一夜を、<wbr><em>ひとつの画面</em>に。</b></span>
-</section>
-
-<div class="hwrap" id="night" data-hud="one night">
-  <div class="hstick">
-    <div class="hhead"><h2>一夜の流れ</h2><span class="en">one night — 19:00 → 01:10</span></div>
-    <div class="hbar"><i id="hbi"></i></div>
-    <div class="htrack" id="htrack">
-      <article class="panel">
-        <span class="ptag">open</span>
-        <div class="pnum">01</div>
-        <div>
-          <h3 class="ptt">19:00 開店</h3>
-          <p class="ptx">新しい注文はスタッフ画面に音と表示でお知らせ。待機中のキャストの人数や、卓ごとの経過時間もひと目でわかります。</p>
-          <ul class="plist">
-            <li><b>a</b>待機中の人数を、出勤数と客数から自動で表示</li>
-            <li><b>b</b>注文の通知音。鳴らなかったときは理由まで記録</li>
-            <li><b>c</b>延長・人数追加・場内指名も、卓一覧から数タップ</li>
-          </ul>
-          <div class="chips"><span>出勤</span><span>待機中</span><span>QR</span></div>
-        </div>
-      </article>
-      <article class="panel">
-        <span class="ptag">order</span>
-        <div class="pnum">02</div>
-        <div>
-          <h3 class="ptt">20:30 注文</h3>
-          <p class="ptx">卓のQRから注文。キャストは飲んだ人を選ぶだけ。複数指名・場内・フリーの売上も、お店が決めた比率どおりに自動で振り分けます。</p>
-          <ul class="plist">
-            <li><b>a</b>指名者本人の1杯は、本人の売上に</li>
-            <li><b>b</b>ヘルプの1杯は「ヘルプ」を押すだけで、付き先の指名者へ</li>
-            <li><b>c</b>複数指名の売上は、人数で自動的に均等分配</li>
-          </ul>
-          <div class="chips"><span>QR注文</span><span>ヘルプ</span><span>按分</span></div>
-        </div>
-      </article>
-      <article class="panel">
-        <span class="ptag">checkout</span>
-        <div class="pnum">03</div>
-        <div>
-          <h3 class="ptt">23:40 会計</h3>
-          <p class="ptx">会計するたびに、日次・月次の売上が自動で積み上がります。現金とカードの内訳、税、カード手数料も会計時に計算済み。</p>
-          <ul class="plist">
-            <li><b>a</b>現金・カードの内訳と税を、会計と同時に計算</li>
-            <li><b>b</b>現金過不足をその場で確認</li>
-            <li><b>c</b>月次の収支・総利益まで自動で表示</li>
-          </ul>
-          <div class="chips"><span>現金</span><span>カード</span><span>日次・月次</span></div>
-        </div>
-      </article>
-      <article class="panel">
-        <span class="ptag">close</span>
-        <div class="pnum">04</div>
-        <div>
-          <h3 class="ptt">01:10 締め</h3>
-          <p class="ptx">項目ごとに売上とバックを自動で計算。打刻から労働時間も反映。キャストは自分のスマホから、いつでも実績を確認できます。</p>
-          <ul class="plist">
-            <li><b>a</b>キャストごとにバック率を個別設定</li>
-            <li><b>b</b>会計のたびに給料の明細を記録。あとから設定を変えても過去分は動かない</li>
-            <li><b>c</b>キャストとスタッフで給料計算の画面を分離</li>
-          </ul>
-          <div class="chips"><span>バック</span><span>打刻</span><span>明細</span></div>
-        </div>
-      </article>
+  <!-- 2. 最初の画面 -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-gold"></span>
+      <span class="blob blob-teal"></span>
+      <span class="blob blob-red"></span>
+      <span class="blob blob-accent"></span>
     </div>
-  </div>
-</div>
-
-<section id="features" data-hud="features">
-  <div class="wh"><div><h2>機能</h2><p class="wlead">注文から給料まで。別々の道具を、ひとつの画面にまとめました。</p></div><span class="en">features — all in one</span></div>
-  <div class="wlist" id="wlist">
-    <a class="row2" href="#contact" data-pv="0"><span class="rno">01</span><span class="rmid"><span class="rt">注文・卓管理</span><p class="rd">スマホやQRから注文。卓一覧には来店時刻・人数・指名がそのまま出ます。</p></span><span class="rright"><span class="ren">order &amp; tables</span><span class="rtags"><span>QR注文</span><span>卓一覧</span><span>ヘルプの1杯</span></span></span><span class="rar">→</span></a>
-    <a class="row2" href="#contact" data-pv="1"><span class="rno">02</span><span class="rmid"><span class="rt">会計</span><p class="rd">伝票を確定して会計。現金とカードを分けて記録します。</p></span><span class="rright"><span class="ren">checkout</span><span class="rtags"><span>伝票確定</span><span>現金・カード</span><span>取り消し</span></span></span><span class="rar">→</span></a>
-    <a class="row2" href="#contact" data-pv="2"><span class="rno">03</span><span class="rmid"><span class="rt">給料計算</span><p class="rd">バック率と按分を自動で計算。確定した明細を保存します。</p></span><span class="rright"><span class="ren">payroll</span><span class="rtags"><span>バック率</span><span>按分</span><span>明細の保存</span></span></span><span class="rar">→</span></a>
-    <a class="row2" href="#contact" data-pv="3"><span class="rno">04</span><span class="rmid"><span class="rt">出勤管理</span><p class="rd">出勤・退勤ボタンと予約出勤。待機中の人数も自動で出ます。</p></span><span class="rright"><span class="ren">shifts</span><span class="rtags"><span>出退勤</span><span>予約出勤</span><span>待機中</span></span></span><span class="rar">→</span></a>
-    <a class="row2" href="#contact" data-pv="4"><span class="rno">05</span><span class="rmid"><span class="rt">売上集計</span><p class="rd">日次・月次の売上と、キャストごとの内訳。</p></span><span class="rright"><span class="ren">sales</span><span class="rtags"><span>日次</span><span>月次</span><span>キャスト別</span></span></span><span class="rar">→</span></a>
-  </div>
-</section>
-
-<section id="about" class="about" data-hud="about" aria-labelledby="ab-t"><div class="in">
-  <span class="en">about — ULTIMAとは</span>
-  <h2 id="ab-t">キャバクラ・ラウンジ・クラブ・スナックのための店舗管理システム</h2>
-  <div class="cols">
-    <div>
-      <p><strong>ULTIMA（ウルティマ）</strong>は、キャバクラをはじめとする夜の接客業に特化した店舗管理システムです。紙の伝票と電卓で行っていた<strong>注文・卓管理・会計</strong>を、スマートフォンやタブレットのブラウザだけで行えます。専用のPOSレジ機器やパソコンの知識は必要ありません。</p>
-      <p>注文はキャストがスマホやQRコードから入力し、卓一覧には来店時刻・人数・指名が自動で反映されます。会計は伝票を確定するだけで、現金とカードを分けて記録します。</p>
+    <button class="motion-toggle" type="button" aria-pressed="false">
+      <span class="motion-icon" aria-hidden="true"></span><span class="motion-label">動きを止める</span>
+    </button>
+    <div class="wrap hero-inner">
+      <p class="hero-company">合同会社ULTIMA</p>
+      <h1 id="hero-title">
+        <span class="hero-en" lang="en">Make work simple.</span>
+        <span class="hero-ja">手間を減らして、目の前の人に向き合う時間を。</span>
+      </h1>
     </div>
-    <div>
-      <p>いちばん手間のかかる<strong>キャストの給料計算</strong>は、バック率と按分比率をお店ごとに設定しておけば自動で計算され、確定した明細が保存されます。指名・場内・フリー・ヘルプといった夜の店ならではの売上の分け方にも対応しています。</p>
-      <p><strong>出勤管理</strong>（出退勤・予約出勤・待機中の人数）と<strong>売上集計</strong>（日次・月次・キャスト別）も同じ画面に入っているため、閉店後の締め作業が短くなります。料金は導入費と月額だけの定額制です。</p>
+    <a class="scroll-cue" href="#statement"><span lang="en">Scroll</span><span class="sr-only">(次の段落へ)</span></a>
+  </section>
+
+  <!-- 3. 宣言文 -->
+  <section class="statement" id="statement" aria-labelledby="statement-title">
+    <div class="wrap">
+      <p class="section-tag" lang="en">Our Focus</p>
+      <h2 id="statement-title" class="statement-title"><span class="ph">むずかしいことは、</span><span class="ph"><em>こちらで</em>。</span><br><span class="ph">使う人には、</span><span class="ph"><em>かんたん</em>に。</span></h2>
+      <p class="statement-body">合同会社ULTIMA は、医科クリニック向けの「院内ネットワーク保守サービス」、個人経営の飲食店向けに開発中の「menufirst」、夜の接客業向けの総合店舗管理サービス「ULTIMA」を手がけています。</p>
     </div>
-  </div>
-</div></section>
-<section id="pricing" data-hud="pricing">
-  <div class="th"><h2>料金と導入</h2><span class="en">pricing — flat rate</span></div>
-  <div class="tgrid">
-    <article class="tcard rv">
-      <div class="sheen"></div>
-      <span class="ttag">setup — one time</span>
-      <h3 class="ttl">導入費 ¥30,000</h3>
-      <p class="td">初回のみ。初期設定と使い方の説明を含みます。</p>
-      <span class="gl">導</span>
+  </section>
+
+  <!-- 4. 事業 -->
+  <section class="business" id="business" aria-labelledby="business-title">
+    <div class="wrap business-head">
+      <p class="section-tag" lang="en">Business</p>
+      <h2 id="business-title" class="business-title">事業一覧</h2>
+    </div>
+
+    <!-- クリニック -->
+    <article class="biz biz-clinic" id="biz-clinic" aria-labelledby="biz-clinic-name">
+      <div class="wrap">
+        <p class="pill-row"><span class="pill">医科クリニック向け</span></p>
+        <p class="biz-display" lang="en" aria-hidden="true"><span>Clinic Network</span> <span class="c">Care</span></p>
+        <div class="biz-body">
+          <figure class="biz-art">
+            <svg viewBox="0 0 400 300" role="img" aria-label="院内ネットワークの中心から各機器へ線がつながり、全体を見わたしている様子を表した図">
+              <rect x="0" y="0" width="400" height="300" rx="28" fill="#e3f0ef"/>
+              <circle cx="200" cy="150" r="104" fill="none" stroke="#9cc8c6" stroke-width="2" stroke-dasharray="6 8"/>
+              <g stroke="#0f6b6b" stroke-width="4" stroke-linecap="round">
+                <path d="M200 150L110 80M200 150L290 80M200 150L100 200M200 150L300 200M200 150L200 250"/>
+              </g>
+              <circle cx="200" cy="150" r="36" fill="#0f6b6b"/>
+              <path d="M188 150h24M200 138v24" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              <g fill="#fff" stroke="#0f6b6b" stroke-width="4">
+                <rect x="86" y="58" width="48" height="40" rx="10"/>
+                <rect x="266" y="58" width="48" height="40" rx="10"/>
+                <rect x="76" y="180" width="48" height="40" rx="10"/>
+                <rect x="276" y="180" width="48" height="40" rx="10"/>
+                <rect x="176" y="232" width="48" height="40" rx="10"/>
+              </g>
+              <g fill="#0f6b6b">
+                <circle cx="110" cy="78" r="5"/><circle cx="290" cy="78" r="5"/><circle cx="100" cy="200" r="5"/><circle cx="300" cy="200" r="5"/><circle cx="200" cy="252" r="5"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="biz-text">
+            <h3 class="biz-name" id="biz-clinic-name">院内ネットワーク保守サービス<span>初回点検と月次保守</span></h3>
+            <p>院内ネットワーク全体を点検し、厚労省チェックリスト対応を代行します。</p>
+            <a class="more" href="clinic/index.html">詳しく見る<span class="sr-only">(院内ネットワーク保守サービス)</span> <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
     </article>
-    <article class="tcard rv">
-      <div class="sheen"></div>
-      <span class="ttag">monthly</span>
-      <h3 class="ttl">月額 ¥40,000</h3>
-      <p class="td">1店舗あたり。注文・会計・給料計算・出勤管理・売上集計のすべてを含みます。</p>
-      <span class="gl">月</span>
-    </article>
-    <article class="tcard rv">
-      <div class="sheen"></div>
-      <span class="ttag">go live</span>
-      <h3 class="ttl">最短3日で稼働</h3>
-      <p class="td">お申し込み → 初期設定 → 店舗での説明。基本は1週間。</p>
-      <span class="gl">日</span>
-    </article>
-  </div>
-  <div class="biz rv"><span class="en">対応業態</span><div class="chips"><span>キャバクラ</span><span>ラウンジ</span><span>クラブ</span><span>スナック</span></div></div>
-</section>
 
-<section id="support" data-hud="support">
-  <div class="pgrid">
-    <div class="rv">
-      <span class="en">support</span>
-      <h2 class="pname">パソコンが苦手でも。</h2>
-      <p class="prole">電話 / チャット / 専任担当</p>
-    </div>
-    <div class="pbio rv">
-      <p>操作方法のご案内から、運用が始まってからのご相談まで。専任の担当が丁寧に対応します。</p>
-      <ul>
-        <li>導入時の初期設定をサポート</li>
-        <li>操作に迷ったときはすぐに相談可能</li>
-        <li>機能追加・改善のご要望も随時反映</li>
+    <!-- menufirst -->
+    <article class="biz biz-menu" id="biz-menu" aria-labelledby="biz-menu-name">
+      <div class="wrap">
+        <p class="pill-row"><span class="pill">個人経営の飲食店向け</span> <span class="pill pill-dev"><span class="dot" aria-hidden="true"></span>開発中・先行導入店を募集しています</span></p>
+        <p class="biz-display" lang="en" aria-hidden="true"><span>Menu</span> <span class="c">First</span></p>
+        <div class="biz-body">
+          <figure class="biz-art">
+            <svg viewBox="0 0 400 300" role="img" aria-label="1 枚のメニューから、4 つの画面へ広がる様子を表した図">
+              <rect x="0" y="0" width="400" height="300" rx="28" fill="#fbe9e3"/>
+              <g stroke="#d2452d" stroke-width="4" stroke-linecap="round" fill="none">
+                <path d="M178 112L120 70M222 112L280 70M178 188L120 230M222 188L280 230"/>
+              </g>
+              <rect x="150" y="90" width="100" height="120" rx="14" fill="#d2452d"/>
+              <rect x="170" y="108" width="60" height="8" rx="4" fill="#fff"/>
+              <rect x="170" y="128" width="60" height="6" rx="3" fill="#f6c6b9"/>
+              <rect x="170" y="144" width="60" height="6" rx="3" fill="#f6c6b9"/>
+              <rect x="170" y="160" width="44" height="6" rx="3" fill="#f6c6b9"/>
+              <rect x="170" y="180" width="30" height="12" rx="6" fill="#fff"/>
+              <g fill="#fff" stroke="#d2452d" stroke-width="3">
+                <rect x="70" y="36" width="62" height="44" rx="10"/>
+                <rect x="268" y="36" width="62" height="44" rx="10"/>
+                <rect x="70" y="220" width="62" height="44" rx="10"/>
+                <rect x="268" y="220" width="62" height="44" rx="10"/>
+              </g>
+              <g fill="#d2452d">
+                <rect x="84" y="48" width="12" height="12" rx="2"/><rect x="100" y="48" width="12" height="12" rx="2"/><rect x="84" y="64" width="12" height="6" rx="2"/>
+                <rect x="82" y="232" width="38" height="6" rx="3"/><rect x="82" y="244" width="26" height="6" rx="3"/>
+                <rect x="280" y="232" width="18" height="20" rx="3"/><rect x="302" y="232" width="18" height="9" rx="3"/>
+              </g>
+              <circle cx="299" cy="58" r="11" fill="none" stroke="#d2452d" stroke-width="3"/>
+              <path d="M288 58h22M299 47c-5 6-5 16 0 22M299 47c5 6 5 16 0 22" fill="none" stroke="#d2452d" stroke-width="2"/>
+            </svg>
+          </figure>
+          <div class="biz-text">
+            <h3 class="biz-name" id="biz-menu-name">menufirst<span>開発中</span></h3>
+            <p>メニューを一度登録するだけ。注文も、多言語も、ホームページも。</p>
+            <a class="more" href="menufirst/index.html">詳しく見る<span class="sr-only">(menufirst)</span> <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- POS -->
+    <article class="biz biz-pos" id="biz-pos" aria-labelledby="biz-pos-name">
+      <div class="wrap">
+        <p class="pill-row"><span class="pill">キャバクラ・ラウンジ・クラブ・スナック向け</span></p>
+        <p class="biz-display" lang="en" aria-hidden="true"><span>Night Venue</span> <span class="c">Management</span></p>
+        <div class="biz-body">
+          <figure class="biz-art">
+            <svg viewBox="0 0 400 300" role="img" aria-label="ひとつの画面に、いくつもの業務がまとまっている様子を表した図">
+              <rect x="0" y="0" width="400" height="300" rx="28" fill="#f6efe2"/>
+              <circle cx="330" cy="62" r="26" fill="#e8c98e"/>
+              <circle cx="342" cy="54" r="22" fill="#f6efe2"/>
+              <rect x="118" y="34" width="164" height="236" rx="24" fill="#1d1a17"/>
+              <rect x="130" y="58" width="140" height="190" rx="10" fill="#2c2722"/>
+              <rect x="142" y="70" width="56" height="44" rx="8" fill="#c9a15c"/>
+              <rect x="202" y="70" width="56" height="44" rx="8" fill="#5a4f43"/>
+              <rect x="142" y="118" width="56" height="44" rx="8" fill="#5a4f43"/>
+              <rect x="202" y="118" width="56" height="44" rx="8" fill="#e8c98e"/>
+              <rect x="142" y="166" width="116" height="30" rx="8" fill="#5a4f43"/>
+              <rect x="142" y="204" width="80" height="10" rx="5" fill="#c9a15c"/>
+              <rect x="142" y="222" width="56" height="10" rx="5" fill="#5a4f43"/>
+              <rect x="184" y="42" width="32" height="6" rx="3" fill="#2c2722"/>
+              <circle cx="70" cy="210" r="6" fill="#c9a15c"/>
+              <circle cx="56" cy="120" r="4" fill="#c9a15c"/>
+              <circle cx="340" cy="200" r="5" fill="#c9a15c"/>
+            </svg>
+          </figure>
+          <div class="biz-text">
+            <h3 class="biz-name" id="biz-pos-name">ULTIMA<span>総合店舗管理サービス</span></h3>
+            <p>注文・売上・給料計算・出勤管理。バラバラだった夜の業務を、ひとつの画面に。</p>
+            <a class="more" href="pos/index.html">詳しく見る<span class="sr-only">(ULTIMA 総合店舗管理サービス)</span> <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5. 問い合わせ誘導 -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <p class="section-tag">お問い合わせ</p>
+      <h2 id="contact-title" class="contact-title" lang="en">Contact</h2>
+      <p class="contact-lead">お問い合わせは、事業ごとの窓口で受け付けています。</p>
+      <ul class="contact-list">
+        <li>
+          <a class="contact-card cc-clinic" href="clinic/index.html#contact">
+            <span class="cc-for">院内ネットワーク保守サービス</span>
+            <span class="cc-title">点検のご相談</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-card cc-menu" href="menufirst/index.html#contact">
+            <span class="cc-for">menufirst</span>
+            <span class="cc-title">先行導入の相談</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-card cc-pos" href="pos/contact.html">
+            <span class="cc-for">ULTIMA(総合店舗管理サービス)</span>
+            <span class="cc-title">お問い合わせ・オンライン相談</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
       </ul>
-      <p class="ssub">開店前から閉店後まで</p>
-      <p>忙しい営業時間も、専任の担当がカバーします。</p>
-      <div class="faq">
-        <h3>faq — よくあるご質問</h3>
-        <details><summary><b>Q</b>パソコンやレジの専門知識がなくても使えますか？</summary><p>はい。スマートフォンやタブレットの基本操作ができれば、特別な知識は不要です。導入時に操作方法もご案内します。</p></details>
-        <details><summary><b>Q</b>複数のキャストが指名された場合、売上はどう計算されますか？</summary><p>選ばれた人数で自動的に均等分配されます。手作業で割り算する必要はありません。フリーや場内の子が飲んだ分を指名者にどれだけ還元するかも、お店ごとに比率を設定できます。</p></details>
-        <details><summary><b>Q</b>料金はいくらですか？</summary><p>導入費 30,000円、月額 40,000円の定額制です。キャストの人数や卓の数で料金は変わりません。</p></details>
-        <details><summary><b>Q</b>導入までどれくらいの期間がかかりますか？</summary><p>お打ち合わせの内容にもよりますが、最短3日、基本は1週間ほどで稼働を開始いただけます。</p></details>
-        <details><summary><b>Q</b>キャストとスタッフで、機能に違いはありますか？</summary><p>ご利用料金は人数にかかわらず定額です。給料計算の画面は、キャスト（歩合制）とスタッフ（時給制）で、それぞれの働き方に合わせて分かれています。</p></details>
-        <details><summary><b>Q</b>通信環境が悪い場合、使えなくなりますか？</summary><p>インターネット接続が必要なクラウド型のサービスです。安定したWi-Fi環境でのご利用をおすすめしています。</p></details>
+    </div>
+  </section>
+
+</main>
+
+<!-- 6. フッター -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <p class="footer-logo">ULTIMA</p>
+      <p class="footer-company">合同会社ULTIMA</p>
+    </div>
+    <div class="footer-map">
+      <div class="footer-col">
+        <p class="footer-head"><a href="clinic/index.html">院内ネットワーク保守サービス</a></p>
+        <ul>
+          <li><a href="clinic/index.html#service">サービス内容</a></li>
+          <li><a href="clinic/index.html#price">料金</a></li>
+          <li><a href="clinic/index.html#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-head"><a href="menufirst/index.html">menufirst</a></p>
+        <ul>
+          <li><a href="menufirst/index.html#features">できること</a></li>
+          <li><a href="menufirst/index.html#plans">プラン</a></li>
+          <li><a href="menufirst/index.html#contact">先行導入の相談</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-head"><a href="pos/index.html">ULTIMA</a></p>
+        <ul>
+          <li><a href="pos/index.html">総合店舗管理サービス</a></li>
+          <li><a href="pos/document-request.html">資料請求</a></li>
+          <li><a href="pos/contact.html">お問い合わせ</a></li>
+        </ul>
       </div>
     </div>
-  </div>
-</section>
-
-<section id="contact" data-hud="contact">
-  <span class="en">contact</span>
-  <h2 class="rv">まずは、<em>話す</em>ところから。</h2>
-  <a class="mega rv" id="mega" href="document-request.html">資料をもらう ↗</a>
-  <a class="xnote" href="contact.html">無料相談はこちら →</a>
-</section>
-
-<footer data-hud="ultima">
-  <div class="flogo" id="flogo">ULTIMA</div>
-  <div class="fmeta">
-    <span>© <span id="y"></span> <span class="bn">ULTIMA</span> — キャバクラ向け総合店舗管理サービス</span>
-    <span><a href="document-request.html">資料請求</a> / <a href="contact.html">お問い合わせ</a></span>
+    <p class="copyright"><small>&copy; 2026 合同会社ULTIMA</small></p>
   </div>
 </footer>
 
 <script>
-(function(){
-  var d=document, w=window, root=d.documentElement;
-  var $=function(q){return d.querySelector(q);};
-  var $$=function(q){return [].slice.call(d.querySelectorAll(q));};
-  d.getElementById('y').textContent=new Date().getFullYear();
+/* 開閉メニューと、最初の画面の動きを止めるスイッチだけ。 */
+(function () {
+  var root = document.documentElement;
 
-  var reduce=w.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var mob=w.matchMedia('(max-width:760px)').matches;
-  var coarse=w.matchMedia('(pointer:coarse)').matches;
-
-  function clamp01(v){return Math.min(Math.max(v,0),1);}
-  function sm(t){t=clamp01(t);return t*t*(3-2*t);}
-  function hsh(n){var x=Math.sin(n)*43758.5453;return x-Math.floor(x);}
-  function pad3(n){var s=''+n;while(3>s.length){s='0'+s;}return s;}
-
-  /* ---------- loader ---------- */
-  var ldn=d.getElementById('ldn'), ldb=d.getElementById('ldb');
-  if(reduce){
-    root.classList.add('loaded');
-  }else{
-    setTimeout(function(){root.classList.add('loaded');},1900); /* safety: never leave the loader up */
-    var t0=performance.now();
-    (function cnt(){
-      var t=performance.now()-t0;
-      var v=sm(t/1250);
-      ldn.textContent=Math.floor(v*100);
-      ldb.style.transform='scaleX('+v.toFixed(3)+')';
-      if(1250>t){requestAnimationFrame(cnt);}
-      else{root.classList.add('loaded');setTimeout(layout,650);}
-    })();
+  // 開閉メニュー(スマホ幅)
+  var toggle = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('site-nav');
+  var toggleLabel = toggle.querySelector('.menu-toggle-label');
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleLabel.textContent = open ? '閉じる' : 'メニュー';
+    root.classList.toggle('menu-open', open);
   }
-
-  /* ---------- reveal ---------- */
-  var targets=$$('.rv');
-  function showAll(){var i=0;for(;i!==targets.length;i++){targets[i].classList.add('on');}}
-  if(reduce||!('IntersectionObserver' in w)){
-    showAll();
-  }else{
-    var io=new IntersectionObserver(function(es){
-      var i=0;
-      for(;i!==es.length;i++){
-        if(es[i].isIntersecting){es[i].target.classList.add('on');io.unobserve(es[i].target);}
-      }
-    },{threshold:.14,rootMargin:'0px 0px -6% 0px'});
-    var i0=0;for(;i0!==targets.length;i0++){io.observe(targets[i0]);}
-    setTimeout(showAll,2400);
-  }
-
-  /* ---------- HUD section name ---------- */
-  var hudn=d.getElementById('hudn');
-  if('IntersectionObserver' in w){
-    var io2=new IntersectionObserver(function(es){
-      var i=0;
-      for(;i!==es.length;i++){
-        if(es[i].isIntersecting){hudn.textContent=es[i].target.getAttribute('data-hud');}
-      }
-    },{rootMargin:'-45% 0px -45% 0px',threshold:0});
-    $$('[data-hud]').forEach(function(s){io2.observe(s);});
-  }
-
-  /* ================= particle field ================= */
-  var cv=d.getElementById('field');
-  var ctx=cv.getContext('2d');
-  var W=0,H=0,K=1,docH=4000;
-  var N=mob?3200:6000;
-  var P=new Float32Array(N*3);
-  var TA=new Float32Array(N*3);
-  var TB=new Float32Array(N*3);
-  var TC=new Float32Array(N*3);
-  var TW=new Float32Array(N*3);
-  var TT=new Float32Array(N*3);
-  /* galaxy base params (spun per frame) */
-  var GR=new Float32Array(N), GA=new Float32Array(N), GY=new Float32Array(N);
-  /* lattice base positions */
-  var LX=new Float32Array(N), LZ=new Float32Array(N);
-  /* per-particle look: twinkle phase, spark flag, colour index */
-  var PH=new Float32Array(N), SPK=new Uint8Array(N), CI=new Uint8Array(N);
-  var i=0;
-  var gnc=Math.max(2,Math.round(Math.sqrt(N*.7*3.4/2.2)));
-  var gnr=Math.max(2,Math.round(N*.7/gnc));
-  for(;i!==N;i++){
-    var i3=i*3;
-    /* chaos */
-    var th=hsh(i*1.3)*6.283, ph=Math.acos(2*hsh(i*2.1)-1);
-    var rr=Math.cbrt(hsh(i*3.7))*1.12+(hsh(i*5.1)-.5)*.3;
-    TA[i3]=Math.sin(ph)*Math.cos(th)*rr*1.3;
-    TA[i3+1]=Math.cos(ph)*rr*.85;
-    TA[i3+2]=Math.sin(ph)*Math.sin(th)*rr;
-    /* sphere */
-    var yk=1-(i/(N-1))*2;
-    var rad=Math.sqrt(Math.max(0,1-yk*yk));
-    var ga2=i*2.39996;
-    TB[i3]=Math.cos(ga2)*rad*.88;
-    TB[i3+1]=yk*.88;
-    TB[i3+2]=Math.sin(ga2)*rad*.88;
-    /* spiral galaxy: 3 arms, radius .95 */
-    var arm=i%3;
-    var gr=.15+.8*Math.sqrt(hsh(i*7.7));
-    GR[i]=gr*.95;
-    GA[i]=arm*2.0944+gr*4.2+(hsh(i*8.3)-.5)*.5;
-    GY[i]=(hsh(i*9.1)-.5)*.08*(1-gr);
-    /* wave lattice: 70% on intersections, 30% offset along a line */
-    var gi=Math.floor(hsh(i*10.7)*gnc), gj=Math.floor(hsh(i*11.9)*gnr);
-    var lu=gi/(gnc-1), lv=gj/(gnr-1);
-    if(.3>hsh(i*12.3)){
-      if(.5>hsh(i*13.1)){lu=hsh(i*14.7);}else{lv=hsh(i*14.7);}
-    }
-    LX[i]=(lu-.5)*3.4;
-    LZ[i]=(lv-.5)*2.2;
-    /* look */
-    PH[i]=hsh(i*15.3)*6.283;
-    SPK[i]=(.04>hsh(i*16.9))?1:0;
-    CI[i]=SPK[i]?(6+(i&1)):(i%8);
-    P[i3]=TA[i3];P[i3+1]=TA[i3+1];P[i3+2]=TA[i3+2];
-  }
-  function fillGalaxy(){
-    var a0=T*.12, c9=Math.cos(.95), s9=Math.sin(.95);
-    var j=0;
-    for(;j!==N;j++){
-      var a=GA[j]+a0, r=GR[j];
-      var tx=Math.cos(a)*r, ty=GY[j], tz=Math.sin(a)*r;
-      var j3=j*3;
-      TC[j3]=tx;TC[j3+1]=ty*c9-tz*s9;TC[j3+2]=ty*s9+tz*c9;
-    }
-  }
-  function fillLattice(){
-    var j=0;
-    for(;j!==N;j++){
-      var x=LX[j], z=LZ[j], j3=j*3;
-      TW[j3]=x;
-      TW[j3+1]=.18*Math.sin(x*2.2+T*1.3)*Math.cos(z*2.6-T*.8)+.06*Math.sin(x*7+T*2)+.1;
-      TW[j3+2]=z;
-    }
-  }
-  /* dot-matrix brand word */
-  function buildText(){
-    var oc=d.createElement('canvas');
-    oc.width=900;oc.height=230;
-    var o=oc.getContext('2d');
-    o.fillStyle='#fff';
-    o.font='italic 900 175px "Noto Serif JP", Georgia, serif';
-    o.fillText('ULTIMA',20,172);
-    var img=o.getImageData(0,0,900,230).data;
-    var pts=[];var wmax=Math.min(900,o.measureText('ULTIMA').width+40);
-    var y2=0;
-    for(;230>y2;y2+=3){
-      var x2=0;
-      for(;900>x2;x2+=3){
-        if(img[(y2*900+x2)*4+3]>120){pts.push([(x2-wmax*.5)/260,(y2-118)/260]);}
-      }
-    }
-    var M=pts.length;
-    if(M>0===false){return;}
-    var j=0;
-    for(;j!==N;j++){
-      var k=(j*2654435761)%M;
-      var j3=j*3;
-      TT[j3]=pts[k][0]+(hsh(j*4.4)-.5)*.018;
-      TT[j3+1]=pts[k][1]+(hsh(j*6.6)-.5)*.018;
-      TT[j3+2]=(hsh(j*9.3)-.5)*.1;
-    }
-  }
-  buildText();
-  if(d.fonts&&d.fonts.ready){d.fonts.ready.then(function(){buildText();layout();});}
-
-  /* 8 steps violet -> gold, pre-tinted sprites */
-  var cols=[];
-  var b=0;
-  for(;b!==8;b++){
-    var t=b/7;
-    cols.push('rgb('+Math.round(120+112*t)+','+Math.round(110+91*t)+','+Math.round(170-28*t)+')');
-  }
-  function mkSprite(sz,col,kind){
-    var c=d.createElement('canvas');
-    c.width=sz;c.height=sz;
-    var o=c.getContext('2d'), h=sz*.5;
-    if(kind===0){
-      var g=o.createRadialGradient(h,h,0,h,h,h);
-      g.addColorStop(0,'rgba(255,255,255,1)');
-      g.addColorStop(.35,'rgba(255,255,255,.55)');
-      g.addColorStop(1,'rgba(255,255,255,0)');
-      o.fillStyle=g;o.fillRect(0,0,sz,sz);
-    }else{
-      var g2=o.createLinearGradient(0,h,sz,h);
-      g2.addColorStop(0,'rgba(255,255,255,0)');g2.addColorStop(.5,'rgba(255,255,255,1)');g2.addColorStop(1,'rgba(255,255,255,0)');
-      o.fillStyle=g2;o.fillRect(0,h-.6,sz,1.2);
-      var g3=o.createLinearGradient(h,0,h,sz);
-      g3.addColorStop(0,'rgba(255,255,255,0)');g3.addColorStop(.5,'rgba(255,255,255,1)');g3.addColorStop(1,'rgba(255,255,255,0)');
-      o.fillStyle=g3;o.fillRect(h-.6,0,1.2,sz);
-      var g4=o.createRadialGradient(h,h,0,h,h,sz*.22);
-      g4.addColorStop(0,'rgba(255,255,255,1)');g4.addColorStop(1,'rgba(255,255,255,0)');
-      o.fillStyle=g4;o.fillRect(0,0,sz,sz);
-    }
-    /* tint: keep alpha, replace colour */
-    o.globalCompositeOperation='source-in';
-    o.fillStyle=col;o.fillRect(0,0,sz,sz);
-    if(kind===1){
-      /* bright core on top */
-      o.globalCompositeOperation='lighter';
-      var g5=o.createRadialGradient(h,h,0,h,h,sz*.1);
-      g5.addColorStop(0,'rgba(255,255,255,.9)');g5.addColorStop(1,'rgba(255,255,255,0)');
-      o.fillStyle=g5;o.fillRect(0,0,sz,sz);
-    }
-    return c;
-  }
-  var SPR_DOT=[], SPR_SPK=[];
-  for(b=0;b!==8;b++){SPR_DOT.push(mkSprite(16,cols[b],0));SPR_SPK.push(mkSprite(24,cols[b],1));}
-
-  var TGT=[TA,TB,TC,TW,TT];
-  var KEYS=[0,800,2400,4200,6000];
-  var ry=0,rx=-.18,rxT=-.18,rotV=0;
-  var mx=0,my=0,pmxL=0,hasPtr=false;
-  var drag=false,dx0=0,dy0=0,moved=0;
-  var sh={x:0,y:0,t:9};
-  var T=0;
-  var pstride=1,slowN=0;
-  var hasPerf=!!(w.performance&&w.performance.now);
-
-  var stmtEl=d.getElementById('stmt'), hwrapEl=d.getElementById('night'),
-      workEl=d.getElementById('features'), footEl=d.querySelector('footer');
-
-  function layout(){
-    docH=root.scrollHeight;
-    KEYS[0]=0;
-    KEYS[1]=Math.max(1,stmtEl.offsetTop-H*.25);
-    KEYS[2]=hwrapEl.offsetTop+Math.max(0,hwrapEl.offsetHeight-H)*.5;
-    KEYS[3]=workEl.offsetTop+workEl.offsetHeight*.35;
-    KEYS[4]=footEl.offsetTop-H*.6;
-    var q=1;
-    for(;q!==5;q++){
-      if(KEYS[q-1]+10>KEYS[q]){KEYS[q]=KEYS[q-1]+10;}
-    }
-    measureTrack();
-  }
-
-  function sizeCanvas(){
-    var dpr=Math.min(w.devicePixelRatio||1,1.6);
-    W=w.innerWidth;H=w.innerHeight;
-    cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    K=Math.min(W,H)*(mob?.31:.36);
-  }
-
-  function drawField(scS){
-    var t0=hasPerf?w.performance.now():0;
-    /* trails: fade the previous frame instead of clearing */
-    ctx.globalCompositeOperation='source-over';
-    ctx.globalAlpha=1;
-    if(reduce){ctx.clearRect(0,0,W,H);}
-    else{ctx.fillStyle='rgba(7,6,10,.32)';ctx.fillRect(0,0,W,H);}
-    /* chaos -> sphere -> galaxy -> lattice -> brand word */
-    var seg=0;
-    var q=1;
-    for(;q!==5;q++){
-      if(scS>KEYS[q]){seg=q;}
-    }
-    if(seg>3){seg=3;}
-    var src=TGT[seg], dst=TGT[seg+1];
-    var f=sm((scS-KEYS[seg])/(KEYS[seg+1]-KEYS[seg]));
-    if(reduce){src=TB;dst=TB;f=0;seg=0;}
-    if(src===TC||dst===TC){fillGalaxy();}
-    if(src===TW||dst===TW){fillLattice();}
-    var br=1+.03*Math.sin(T*.9);
-    var mS=(src===TB||src===TC)?br:1, mD=(dst===TB||dst===TC)?br:1;
-    var txtW=(seg===3)?f:0;
-    if(scS>KEYS[4]){txtW=1;}
-    var chaosW=reduce?0:(seg===0?1-f:0);
-
-    var pmx=(mx/W-.5), pmy=(my/H-.5);
-    var RY=(ry+pmx*.3)*(1-txtW), RX=(rx+pmy*.2)*(1-txtW)+(-.04*txtW);
-    var cX=Math.cos(RX), sX=Math.sin(RX);
-    var cY=Math.cos(RY), sY=Math.sin(RY);
-    var persp=2.6;
-    var shA=1>sh.t;
-    var ccx=W*.5, ccy=H*.44;
-
-    /* centre glow (faded out while in chaos) */
-    ctx.globalCompositeOperation='lighter';
-    if(1>chaosW){
-      var gR=K*1.6;
-      var gg=ctx.createRadialGradient(ccx,ccy,0,ccx,ccy,gR);
-      gg.addColorStop(0,'rgba(201,161,92,.10)');
-      gg.addColorStop(1,'rgba(201,161,92,0)');
-      ctx.globalAlpha=1-chaosW;
-      ctx.fillStyle=gg;
-      ctx.fillRect(ccx-gR,ccy-gR,gR*2,gR*2);
-    }
-
-    var base=mob?1.5:3.8; var alM=mob?.62:1; var szMax=mob?4.5:1e9; /* phone: smaller, dimmer dust so text stays readable */
-    var smin=.72, sinv=1/(1.6-.72);
-    var useCur=hasPtr&&!coarse&&!reduce;
-    var RR=sh.t*Math.max(W,H);
-    var j=0;
-    for(;N>j;j++){
-      var j3=j*3;
-      var gx=src[j3]*mS+(dst[j3]*mD-src[j3]*mS)*f;
-      var gy=src[j3+1]*mS+(dst[j3+1]*mD-src[j3+1]*mS)*f;
-      var gz=src[j3+2]*mS+(dst[j3+2]*mD-src[j3+2]*mS)*f;
-      P[j3]+=(gx-P[j3])*.07;
-      P[j3+1]+=(gy-P[j3+1])*.07;
-      P[j3+2]+=(gz-P[j3+2])*.07;
-      if(pstride===2&&(j&1)){continue;}
-      var x=P[j3], y=P[j3+1], z=P[j3+2];
-      var y1=y*cX-z*sX, z1=y*sX+z*cX;
-      var x2=x*cY+z1*sY, z2=-x*sY+z1*cY;
-      var s=persp/(persp-z2);
-      var sx=ccx+x2*s*K;
-      var sy=ccy+y1*s*K;
-      var sz=base*s*s; if(sz>szMax){sz=szMax;}
-      var al=(s-smin)*sinv;
-      if(al>1){al=1;}if(0>al){al=0;}
-      al=(.15+.85*al)*alM;
-      if(shA){
-        var dxs=sx-sh.x, dys=sy-sh.y;
-        var ds=Math.sqrt(dxs*dxs+dys*dys)+.001;
-        var g=Math.exp(-(ds-RR)*(ds-RR)/26000)*(1-sh.t);
-        sx+=dxs/ds*g*32;
-        sy+=dys/ds*g*32;
-        sz*=1+g*1.6;
-      }
-      if(useCur){
-        var dxc=sx-mx, dyc=sy-my;
-        var dq=dxc*dxc+dyc*dyc;
-        if(19600>dq){
-          var dc=Math.sqrt(dq)+.001;
-          var gc=1-dc/140;gc*=gc;
-          sx+=dxc/dc*gc*26;
-          sy+=dyc/dc*gc*26;
-          al+=gc*.5;
-        }
-      }
-      var img;
-      if(SPK[j]){
-        sz*=1.8;
-        al*=.55+.45*Math.sin(T*2.2+PH[j]);
-        img=SPR_SPK[CI[j]];
-      }else{
-        img=SPR_DOT[CI[j]];
-      }
-      if(al>1){al=1;}
-      ctx.globalAlpha=al;
-      ctx.drawImage(img,sx-sz*.5,sy-sz*.5,sz,sz);
-    }
-    if(shA){
-      ctx.globalAlpha=(1-sh.t)*.4;
-      ctx.strokeStyle='#e8c98e';
-      ctx.lineWidth=1;
-      ctx.beginPath();
-      ctx.arc(sh.x,sh.y,sh.t*Math.max(W,H),0,6.283);
-      ctx.stroke();
-    }
-    /* vignette */
-    ctx.globalCompositeOperation='source-over';
-    ctx.globalAlpha=1;
-    var vr=Math.sqrt(W*W+H*H)*.5;
-    var vg=ctx.createRadialGradient(W*.5,H*.5,vr*.55,W*.5,H*.5,vr);
-    vg.addColorStop(0,'rgba(7,6,10,0)');
-    vg.addColorStop(1,'rgba(7,6,10,.75)');
-    ctx.fillStyle=vg;
-    ctx.fillRect(0,0,W,H);
-    /* performance guard: halve once after 3 slow frames in a row */
-    if(hasPerf&&pstride===1&&!reduce){
-      if(w.performance.now()-t0>24){slowN++;if(slowN>=3){pstride=2;}}else{slowN=0;}
-    }
-  }
-
-  /* drag rotate / tap ripple */
-  if(!reduce){
-    w.addEventListener('pointerdown',function(e){
-      if(e.target.closest('a,button')){return;}
-      drag=true;moved=0;dx0=e.clientX;dy0=e.clientY;
-    },{passive:true});
-    w.addEventListener('pointermove',function(e){
-      mx=e.clientX;my=e.clientY;hasPtr=e.pointerType!=='touch';
-      if(!drag){return;}
-      var dx=e.clientX-dx0, dy=e.clientY-dy0;
-      moved+=Math.abs(dx)+Math.abs(dy);
-      if(Math.abs(dx)>Math.abs(dy)*.7){rotV+=dx*.0004;}
-      if(!coarse){
-        rxT+=dy*.003;
-        if(rxT>1.1){rxT=1.1;}
-        if(-1.1>rxT){rxT=-1.1;}
-      }
-      dx0=e.clientX;dy0=e.clientY;
-    },{passive:true});
-    w.addEventListener('pointerup',function(e){
-      if(drag&&7>moved&&!e.target.closest('a,button,.row2,.tcard')){
-        sh={x:e.clientX,y:e.clientY,t:0};
-      }
-      drag=false;
-    },{passive:true});
-  }
-
-  /* ---------- statement ---------- */
-  var lines=$$('.stmt .line').map(function(el){
-    return {el:el,b:el.querySelector('b'),dx:parseFloat(el.getAttribute('data-dx'))||0};
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); toggle.focus(); }
   });
 
-  /* ---------- pinned horizontal ---------- */
-  var htrack=d.getElementById('htrack'), hbi=d.getElementById('hbi');
-  var panels=$$('.panel');
-  var pnums=panels.map(function(p){return p.querySelector('.pnum');});
-  var usePin=!mob&&!reduce;
-  var trackMax=0;
-  function measureTrack(){trackMax=Math.max(0,htrack.scrollWidth-W+W*.12);}
-
-  /* ---------- cursor / magnet / tilt / preview ---------- */
-  var cur=d.getElementById('cur'), curR=d.getElementById('curR');
-  var cx=0,cy=0,rxc=0,ryc=0;
-  if(!coarse){
-    d.addEventListener('mouseover',function(e){
-      if(e.target.closest('a,button,.row2,.tcard,.mega,.hcta')){root.classList.add('curbig');}
-      else{root.classList.remove('curbig');}
-    });
+  // 動きのスイッチ(動きを減らす設定のときは、最初から止める)
+  var btn = document.querySelector('.motion-toggle');
+  var label = btn.querySelector('.motion-label');
+  function setMotion(on) {
+    root.classList.toggle('motion-on', on);
+    root.classList.toggle('motion-off', !on);
+    btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    label.textContent = on ? '動きを止める' : '動きを再開';
   }
-  var mega=d.getElementById('mega');
-  function magnet(){
-    if(coarse||!mega){return;}
-    var r=mega.getBoundingClientRect();
-    var inX=mx>r.left-70&&r.right+70>mx;
-    var inY=my>r.top-70&&r.bottom+70>my;
-    if(inX&&inY){
-      var tx=(mx-(r.left+r.width*.5))*.28;
-      var ty=(my-(r.top+r.height*.5))*.34;
-      if(tx>18){tx=18;}if(-18>tx){tx=-18;}
-      if(ty>14){ty=14;}if(-14>ty){ty=-14;}
-      mega.style.transform='translate3d('+tx.toFixed(1)+'px,'+ty.toFixed(1)+'px,0)';
-    }else if(mega.style.transform!==''){mega.style.transform='';}
-  }
-  if(!coarse&&!reduce){
-    $$('.tcard').forEach(function(card){
-      card.addEventListener('pointermove',function(e){
-        var r=card.getBoundingClientRect();
-        var xn=(e.clientX-r.left)/r.width, yn=(e.clientY-r.top)/r.height;
-        card.style.transform='perspective(900px) rotateX('+((.5-yn)*7).toFixed(2)+'deg) rotateY('+((xn-.5)*9).toFixed(2)+'deg)';
-        card.style.setProperty('--mx',(xn*100).toFixed(1)+'%');
-        card.style.setProperty('--my',(yn*100).toFixed(1)+'%');
-      });
-      card.addEventListener('pointerleave',function(){card.style.transform='';});
-    });
-  }
-  var prev=d.getElementById('prev'), pvs=d.getElementById('pvs'), wlist=d.getElementById('wlist');
-  var pvx=0,pvy=0,pvr=0;
-  if(!coarse&&!reduce){
-    $$('.row2').forEach(function(row){
-      row.addEventListener('pointerenter',function(){
-        pvs.style.transform='translateY(-'+(parseInt(row.getAttribute('data-pv'),10)*20)+'%)';
-        prev.classList.add('show');
-      });
-    });
-    wlist.addEventListener('pointerleave',function(){prev.classList.remove('show');});
-  }
-
-  /* ---------- velocity skew ---------- */
-  var skewEls=[d.getElementById('h1'),stmtEl,wlist,d.getElementById('flogo')];
-  var velS=0,lastS=0;
-
-  /* ---------- HUD ---------- */
-  var hudp=d.getElementById('hudp'), pbi=d.getElementById('pbi'), lastP=-1;
-
-  /* ---------- master loop ---------- */
-  function tick(){
-    if(!d.hidden){
-      var scS=w.pageYOffset||root.scrollTop;
-      T+=.016;
-      velS+=((scS-lastS)-velS)*.12;
-      lastS=scS;
-      ry+=.0016+rotV;
-      rotV*=.94;
-      rx+=(rxT-rx)*.08;
-      if(1>sh.t){sh.t+=.045;}
-      drawField(scS);
-      /* statement scrub + drift */
-      var li=0;
-      for(;li!==lines.length;li++){
-        var L=lines[li];
-        var r=L.el.getBoundingClientRect();
-        if(r.top>H+60){L.b.style.clipPath='inset(0 100% 0 0)';continue;}
-        if(-60>r.bottom){L.b.style.clipPath='inset(0 0% 0 0)';continue;}
-        var pr=clamp01((H*.82-r.top)/(H*.55));
-        L.b.style.clipPath='inset(0 '+((1-pr)*100).toFixed(2)+'% 0 0)';
-        var c=(r.top+r.height*.5-H*.5)/H;
-        L.el.style.transform='translateX('+(c*L.dx*-28).toFixed(1)+'px)';
-      }
-      /* pin */
-      if(usePin){
-        var rw=hwrapEl.getBoundingClientRect();
-        var den=rw.height-H;
-        if(den>0){
-          var prg=clamp01(-rw.top/den);
-          htrack.style.transform='translate3d(-'+(prg*trackMax).toFixed(1)+'px,0,0)';
-          hbi.style.transform='scaleX('+prg.toFixed(3)+')';
-          var pi=0;
-          for(;pi!==panels.length;pi++){
-            if(prg>pi*.26){panels[pi].classList.add('on');}
-            pnums[pi].style.transform='translate3d('+(-prg*90).toFixed(1)+'px,0,0)';
-          }
-        }
-      }
-      /* velocity skew */
-      var deg=velS*.05;
-      if(deg>4){deg=4;}
-      if(-4>deg){deg=-4;}
-      var si=0;
-      for(;si!==skewEls.length;si++){
-        if(Math.abs(deg)>.04){skewEls[si].style.transform='skewY('+deg.toFixed(2)+'deg)';}
-        else if(skewEls[si].style.transform!==''){skewEls[si].style.transform='';}
-      }
-      /* HUD */
-      var p=clamp01(scS/(docH-H));
-      var pc=Math.round(p*100);
-      if(pc!==lastP){lastP=pc;hudp.textContent=pad3(pc);pbi.style.transform='scaleX('+p.toFixed(3)+')';}
-      /* cursor + preview */
-      if(!coarse){
-        cx+=(mx-cx)*.3;cy+=(my-cy)*.3;
-        rxc+=(mx-rxc)*.13;ryc+=(my-ryc)*.13;
-        cur.style.transform='translate(-50%,-50%) translate3d('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px,0)';
-        curR.style.transform='translate(-50%,-50%) translate3d('+rxc.toFixed(1)+'px,'+ryc.toFixed(1)+'px,0)';
-        pvx+=(mx+30-pvx)*.16;pvy+=(my+26-pvy)*.16;
-        pvr+=((mx-pmxL)*.55-pvr)*.1;
-        if(pvr>10){pvr=10;}if(-10>pvr){pvr=-10;}
-        pmxL=mx;
-        prev.style.transform='translate3d('+pvx.toFixed(1)+'px,'+pvy.toFixed(1)+'px,0) rotate('+pvr.toFixed(2)+'deg)';
-        magnet();
-      }
-    }
-    requestAnimationFrame(tick);
-  }
-
-  function onResize(){
-    mob=w.matchMedia('(max-width:760px)').matches;
-    usePin=!mob&&!reduce;
-    sizeCanvas();
-    layout();
-    if(reduce){staticFrame();}
-  }
-  w.addEventListener('resize',onResize);
-  w.addEventListener('load',layout);
-
-  function staticFrame(){
-    ry=.6;rx=-.22;
-    var i2=0;
-    for(;i2!==N*3;i2++){P[i2]=TB[i2];}
-    drawField(0);
-  }
-
-  sizeCanvas();
-  layout();
-  if(reduce){
-    staticFrame();
-    w.addEventListener('scroll',function(){
-      var p=clamp01((w.pageYOffset||0)/(docH-H));
-      hudp.textContent=pad3(Math.round(p*100));
-      pbi.style.transform='scaleX('+p.toFixed(3)+')';
-    },{passive:true});
-  }else{
-    requestAnimationFrame(tick);
-  }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setMotion(!reduce);
+  btn.addEventListener('click', function () {
+    setMotion(!root.classList.contains('motion-on'));
+  });
 })();
-
 </script>
-
 </body>
 </html>

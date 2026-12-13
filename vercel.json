@@ -1,6 +1,9 @@
 {
   "redirects": [
     { "source": "/", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/", "permanent": true },
-    { "source": "/:path+", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/:path+", "permanent": true }
+    { "source": "/:path+", "has": [{ "type": "host", "value": "ultima-homepage.vercel.app" }], "destination": "https://ultima-pos.jp/:path+", "permanent": true },
+    { "source": "/contact.html", "destination": "/pos/contact.html", "permanent": true },
+    { "source": "/document-request.html", "destination": "/pos/document-request.html", "permanent": true },
+    { "source": "/og-image.jpg", "destination": "/pos/og-image.jpg", "permanent": true }
   ]
 }
