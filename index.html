@@ -91,25 +91,62 @@
         <p class="biz-display" lang="en" aria-hidden="true"><span>Clinic Network</span> <span class="c">Care</span></p>
         <div class="biz-body">
           <figure class="biz-art">
-            <svg viewBox="0 0 400 300" role="img" aria-label="院内ネットワークの中心から各機器へ線がつながり、全体を見わたしている様子を表した図">
-              <rect x="0" y="0" width="400" height="300" rx="28" fill="#e3f0ef"/>
-              <circle cx="200" cy="150" r="104" fill="none" stroke="#9cc8c6" stroke-width="2" stroke-dasharray="6 8"/>
-              <g stroke="#0f6b6b" stroke-width="4" stroke-linecap="round">
-                <path d="M200 150L110 80M200 150L290 80M200 150L100 200M200 150L300 200M200 150L200 250"/>
-              </g>
-              <circle cx="200" cy="150" r="36" fill="#0f6b6b"/>
-              <path d="M188 150h24M200 138v24" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+            <svg viewBox="0 0 800 600" role="img" aria-label="院内ネットワークの点検レポートを中心に、機器のつながりの図とチェックリストが重なっている様子を表した図">
+              <defs><filter id="sh-clinic" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0b4f4f" flood-opacity=".20"/></filter></defs>
+              <rect width="800" height="600" fill="#e3f0ef"/>
+              <circle cx="660" cy="110" r="220" fill="#d5e9e7"/>
+              <circle cx="80" cy="570" r="130" fill="#d5e9e7"/>
+              <g class="float d2"><g transform="rotate(-5 180 330)" filter="url(#sh-clinic)">
+              <rect x="36" y="200" width="290" height="260" rx="26" fill="#fff"/>
+              <text x="64" y="246" font-size="22" fill="#5d7f7e">院内LAN</text>
+              <path d="M181 350L104 298M181 350L258 298M181 350L104 410M181 350L258 410" stroke="#9cc8c6" stroke-width="5" stroke-linecap="round" fill="none"/>
               <g fill="#fff" stroke="#0f6b6b" stroke-width="4">
-                <rect x="86" y="58" width="48" height="40" rx="10"/>
-                <rect x="266" y="58" width="48" height="40" rx="10"/>
-                <rect x="76" y="180" width="48" height="40" rx="10"/>
-                <rect x="276" y="180" width="48" height="40" rx="10"/>
-                <rect x="176" y="232" width="48" height="40" rx="10"/>
+              <rect x="80" y="278" width="48" height="40" rx="10"/>
+              <rect x="234" y="278" width="48" height="40" rx="10"/>
+              <rect x="80" y="390" width="48" height="40" rx="10"/>
+              <rect x="234" y="390" width="48" height="40" rx="10"/>
+              </g><g fill="#0f6b6b">
+              <circle cx="104" cy="298" r="6"/>
+              <circle cx="258" cy="298" r="6"/>
+              <circle cx="104" cy="410" r="6"/>
+              <circle cx="258" cy="410" r="6"/>
               </g>
-              <g fill="#0f6b6b">
-                <circle cx="110" cy="78" r="5"/><circle cx="290" cy="78" r="5"/><circle cx="100" cy="200" r="5"/><circle cx="300" cy="200" r="5"/><circle cx="200" cy="252" r="5"/>
-              </g>
-            </svg>
+              <circle cx="181" cy="350" r="30" fill="#0f6b6b"/>
+              <path d="M169 350h24M181 338v24" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              </g></g>
+              <g filter="url(#sh-clinic)"><rect x="300" y="56" width="350" height="474" rx="28" fill="#fff"/></g>
+              <text x="334" y="120" font-size="30" font-weight="900" fill="#16171a">点検レポート</text>
+              <rect x="334" y="144" width="282" height="3" rx="1.5" fill="#e3f0ef"/>
+              <circle cx="352" cy="198" r="17" fill="#0f6b6b"/>
+              <path d="M344 198l6 6 11-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <text x="384" y="207" font-size="24" fill="#16171a">電子カルテ</text>
+              <circle cx="352" cy="260" r="17" fill="#0f6b6b"/>
+              <path d="M344 260l6 6 11-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <text x="384" y="269" font-size="24" fill="#16171a">レセコン</text>
+              <circle cx="352" cy="322" r="17" fill="#0f6b6b"/>
+              <path d="M344 322l6 6 11-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <text x="384" y="331" font-size="24" fill="#16171a">オンライン資格確認</text>
+              <circle cx="352" cy="384" r="17" fill="#0f6b6b"/>
+              <path d="M344 384l6 6 11-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <text x="384" y="393" font-size="24" fill="#16171a">VPN装置</text>
+              <circle cx="352" cy="446" r="15" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-dasharray="7 7"/>
+              <text x="384" y="455" font-size="24" fill="#16171a">無線LAN</text>
+              <g class="float d3"><g transform="rotate(6 690 470)" filter="url(#sh-clinic)">
+              <rect x="612" y="378" width="150" height="184" rx="18" fill="#fff"/>
+              <rect x="632" y="400" width="84" height="12" rx="6" fill="#0f6b6b"/>
+              <rect x="632" y="434" width="22" height="22" rx="6" fill="#e3f0ef" stroke="#0f6b6b" stroke-width="3"/>
+              <path d="M637 445l4 4 8-9" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <rect x="666" y="440" width="74" height="10" rx="5" fill="#cfe5e3"/>
+              <rect x="632" y="472" width="22" height="22" rx="6" fill="#e3f0ef" stroke="#0f6b6b" stroke-width="3"/>
+              <path d="M637 483l4 4 8-9" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <rect x="666" y="478" width="60" height="10" rx="5" fill="#cfe5e3"/>
+              <rect x="632" y="510" width="22" height="22" rx="6" fill="#e3f0ef" stroke="#0f6b6b" stroke-width="3"/>
+              <rect x="666" y="516" width="68" height="10" rx="5" fill="#cfe5e3"/>
+              </g></g>
+              <g class="float"><g filter="url(#sh-clinic)"><circle cx="300" cy="528" r="54" fill="#0f6b6b"/></g>
+              <path d="M300 496l26 10v20c0 19-12 31-26 38-14-7-26-19-26-38v-20z" fill="#fff"/>
+              <path d="M288 528l9 9 15-17" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+              </svg>
           </figure>
           <div class="biz-text">
             <h3 class="biz-name" id="biz-clinic-name">院内ネットワーク保守サービス<span>初回点検と月次保守</span></h3>
@@ -127,31 +164,93 @@
         <p class="biz-display" lang="en" aria-hidden="true"><span>Menu</span> <span class="c">First</span></p>
         <div class="biz-body">
           <figure class="biz-art">
-            <svg viewBox="0 0 400 300" role="img" aria-label="1 枚のメニューから、4 つの画面へ広がる様子を表した図">
-              <rect x="0" y="0" width="400" height="300" rx="28" fill="#fbe9e3"/>
-              <g stroke="#d2452d" stroke-width="4" stroke-linecap="round" fill="none">
-                <path d="M178 112L120 70M222 112L280 70M178 188L120 230M222 188L280 230"/>
+            <svg viewBox="0 0 800 600" role="img" aria-label="スマホの注文画面を中心に、QR コード、多言語の表示、お店のホームページ、厨房の注文表示の 4 つが広がっている様子を表した図">
+              <defs><filter id="sh-menu" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#7a2414" flood-opacity=".18"/></filter></defs>
+              <rect width="800" height="600" fill="#fbe9e3"/>
+              <circle cx="400" cy="300" r="256" fill="#f8ddd4"/>
+              <path d="M400 300L150 165M400 300L655 160M400 300L150 425M400 300L660 420" stroke="#e39a88" stroke-width="4" stroke-dasharray="3 13" stroke-linecap="round" fill="none"/>
+              <g class="float d2"><g transform="rotate(-6 150 165)" filter="url(#sh-menu)">
+              <rect x="66" y="74" width="168" height="182" rx="22" fill="#fff"/>
+              <rect x="96" y="94" width="36" height="36" rx="7" fill="#1d1a17"/><rect x="105" y="103" width="18" height="18" rx="3" fill="#fff"/><rect x="110" y="108" width="8" height="8" rx="1.5" fill="#1d1a17"/>
+              <rect x="168" y="94" width="36" height="36" rx="7" fill="#1d1a17"/><rect x="177" y="103" width="18" height="18" rx="3" fill="#fff"/><rect x="182" y="108" width="8" height="8" rx="1.5" fill="#1d1a17"/>
+              <rect x="96" y="166" width="36" height="36" rx="7" fill="#1d1a17"/><rect x="105" y="175" width="18" height="18" rx="3" fill="#fff"/><rect x="110" y="180" width="8" height="8" rx="1.5" fill="#1d1a17"/>
+              <g fill="#1d1a17">
+              <rect x="144" y="94" width="12" height="12" rx="2"/>
+              <rect x="144" y="118" width="12" height="12" rx="2"/>
+              <rect x="156" y="106" width="12" height="12" rx="2"/>
+              <rect x="144" y="142" width="12" height="12" rx="2"/>
+              <rect x="168" y="142" width="12" height="12" rx="2"/>
+              <rect x="192" y="142" width="12" height="12" rx="2"/>
+              <rect x="96" y="142" width="12" height="12" rx="2"/>
+              <rect x="120" y="142" width="12" height="12" rx="2"/>
+              <rect x="180" y="154" width="12" height="12" rx="2"/>
+              <rect x="144" y="166" width="12" height="12" rx="2"/>
+              <rect x="168" y="166" width="12" height="12" rx="2"/>
+              <rect x="192" y="178" width="12" height="12" rx="2"/>
+              <rect x="156" y="190" width="12" height="12" rx="2"/>
+              <rect x="180" y="190" width="12" height="12" rx="2"/>
+              <rect x="144" y="178" width="12" height="12" rx="2"/>
               </g>
-              <rect x="150" y="90" width="100" height="120" rx="14" fill="#d2452d"/>
-              <rect x="170" y="108" width="60" height="8" rx="4" fill="#fff"/>
-              <rect x="170" y="128" width="60" height="6" rx="3" fill="#f6c6b9"/>
-              <rect x="170" y="144" width="60" height="6" rx="3" fill="#f6c6b9"/>
-              <rect x="170" y="160" width="44" height="6" rx="3" fill="#f6c6b9"/>
-              <rect x="170" y="180" width="30" height="12" rx="6" fill="#fff"/>
-              <g fill="#fff" stroke="#d2452d" stroke-width="3">
-                <rect x="70" y="36" width="62" height="44" rx="10"/>
-                <rect x="268" y="36" width="62" height="44" rx="10"/>
-                <rect x="70" y="220" width="62" height="44" rx="10"/>
-                <rect x="268" y="220" width="62" height="44" rx="10"/>
-              </g>
-              <g fill="#d2452d">
-                <rect x="84" y="48" width="12" height="12" rx="2"/><rect x="100" y="48" width="12" height="12" rx="2"/><rect x="84" y="64" width="12" height="6" rx="2"/>
-                <rect x="82" y="232" width="38" height="6" rx="3"/><rect x="82" y="244" width="26" height="6" rx="3"/>
-                <rect x="280" y="232" width="18" height="20" rx="3"/><rect x="302" y="232" width="18" height="9" rx="3"/>
-              </g>
-              <circle cx="299" cy="58" r="11" fill="none" stroke="#d2452d" stroke-width="3"/>
-              <path d="M288 58h22M299 47c-5 6-5 16 0 22M299 47c5 6 5 16 0 22" fill="none" stroke="#d2452d" stroke-width="2"/>
-            </svg>
+              <text x="150" y="238" font-size="20" text-anchor="middle" fill="#c23b24">QR 注文</text>
+              </g></g>
+              <g class="float d3"><g transform="rotate(5 655 160)" filter="url(#sh-menu)">
+              <rect x="566" y="66" width="178" height="188" rx="22" fill="#fff"/>
+              <rect x="584" y="86" width="142" height="42" rx="21" fill="#c23b24"/>
+              <text x="655" y="115" font-size="21" text-anchor="middle" fill="#fff">English</text>
+              <rect x="584" y="138" width="142" height="42" rx="21" fill="#fbe9e3"/>
+              <text x="655" y="167" font-size="21" text-anchor="middle" fill="#c23b24">中文</text>
+              <rect x="584" y="190" width="142" height="42" rx="21" fill="#fbe9e3"/>
+              <text x="655" y="219" font-size="21" text-anchor="middle" fill="#c23b24">한국어</text>
+              </g></g>
+              <g class="float d4"><g transform="rotate(4 150 425)" filter="url(#sh-menu)">
+              <rect x="52" y="330" width="196" height="190" rx="22" fill="#fff"/>
+              <g fill="#e9b7aa"><circle cx="74" cy="352" r="5"/><circle cx="90" cy="352" r="5"/><circle cx="106" cy="352" r="5"/></g>
+              <rect x="70" y="370" width="160" height="62" rx="12" fill="#f4b9a6"/>
+              <circle cx="198" cy="392" r="13" fill="#fbe9e3"/>
+              <path d="M70 432v-16l34-22 30 20 22-12 74 30z" fill="#e58f77"/>
+              <text x="70" y="468" font-size="22" font-weight="900" fill="#16171a">食堂 さくら</text>
+              <rect x="70" y="484" width="120" height="9" rx="4.5" fill="#f1d5cc"/>
+              <rect x="70" y="500" width="84" height="9" rx="4.5" fill="#f1d5cc"/>
+              </g></g>
+              <g class="float"><g transform="rotate(-4 660 420)" filter="url(#sh-menu)">
+              <rect x="562" y="326" width="196" height="190" rx="22" fill="#1d1a17"/>
+              <rect x="582" y="346" width="64" height="32" rx="16" fill="#c23b24"/>
+              <text x="614" y="369" font-size="18" text-anchor="middle" fill="#fff">新規</text>
+              <text x="660" y="371" font-size="22" font-weight="900" fill="#fff">3番席</text>
+              <text x="582" y="418" font-size="20" fill="#f3e7e2">唐揚げ定食 ×1</text>
+              <text x="582" y="448" font-size="20" fill="#f3e7e2">生ビール ×1</text>
+              <rect x="582" y="466" width="156" height="36" rx="18" fill="#fff"/>
+              <text x="660" y="491" font-size="19" text-anchor="middle" fill="#1d1a17">受付</text>
+              </g></g>
+              <g filter="url(#sh-menu)"><rect x="270" y="44" width="260" height="512" rx="40" fill="#1d1a17"/></g>
+              <rect x="282" y="56" width="236" height="488" rx="30" fill="#fff"/>
+              <text x="300" y="112" font-size="24" font-weight="900" fill="#16171a">3番席</text>
+              <rect x="412" y="86" width="90" height="36" rx="18" fill="#fbe9e3"/>
+              <text x="457" y="111" font-size="18" text-anchor="middle" fill="#c23b24">日本語</text>
+              <rect x="300" y="138" width="72" height="34" rx="17" fill="#c23b24"/>
+              <text x="336" y="162" font-size="18" text-anchor="middle" fill="#fff">定食</text>
+              <rect x="380" y="138" width="96" height="34" rx="17" fill="#f3f3f1"/>
+              <text x="428" y="162" font-size="18" text-anchor="middle" fill="#6a6e76">ドリンク</text>
+              <rect x="300" y="206" width="52" height="52" rx="12" fill="#f0b27a"/>
+              <text x="364" y="231" font-size="19" fill="#16171a">唐揚げ定食</text>
+              <rect x="364" y="244" width="52" height="8" rx="4" fill="#e7e2de"/>
+              <circle cx="490" cy="232" r="16" fill="#c23b24"/>
+              <path d="M482 232h16M490 224v16" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+              <rect x="300" y="270" width="200" height="2" fill="#f1eeeb"/>
+              <rect x="300" y="284" width="52" height="52" rx="12" fill="#f4d06f"/>
+              <text x="364" y="309" font-size="19" fill="#16171a">生ビール</text>
+              <rect x="364" y="322" width="52" height="8" rx="4" fill="#e7e2de"/>
+              <circle cx="490" cy="310" r="16" fill="#c23b24"/>
+              <path d="M482 310h16M490 302v16" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+              <rect x="300" y="348" width="200" height="2" fill="#f1eeeb"/>
+              <rect x="300" y="362" width="52" height="52" rx="12" fill="#a9cf97"/>
+              <text x="364" y="387" font-size="19" fill="#16171a">枝豆</text>
+              <rect x="364" y="400" width="52" height="8" rx="4" fill="#e7e2de"/>
+              <circle cx="490" cy="388" r="16" fill="#c23b24"/>
+              <path d="M482 388h16M490 380v16" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+              <rect x="300" y="472" width="200" height="50" rx="25" fill="#c23b24"/>
+              <text x="400" y="505" font-size="22" font-weight="900" text-anchor="middle" fill="#fff">注文する</text>
+              </svg>
           </figure>
           <div class="biz-text">
             <h3 class="biz-name" id="biz-menu-name">menufirst<span>開発中</span></h3>
@@ -169,24 +268,69 @@
         <p class="biz-display" lang="en" aria-hidden="true"><span>Night Venue</span> <span class="c">Management</span></p>
         <div class="biz-body">
           <figure class="biz-art">
-            <svg viewBox="0 0 400 300" role="img" aria-label="ひとつの画面に、いくつもの業務がまとまっている様子を表した図">
-              <rect x="0" y="0" width="400" height="300" rx="28" fill="#f6efe2"/>
-              <circle cx="330" cy="62" r="26" fill="#e8c98e"/>
-              <circle cx="342" cy="54" r="22" fill="#f6efe2"/>
-              <rect x="118" y="34" width="164" height="236" rx="24" fill="#1d1a17"/>
-              <rect x="130" y="58" width="140" height="190" rx="10" fill="#2c2722"/>
-              <rect x="142" y="70" width="56" height="44" rx="8" fill="#c9a15c"/>
-              <rect x="202" y="70" width="56" height="44" rx="8" fill="#5a4f43"/>
-              <rect x="142" y="118" width="56" height="44" rx="8" fill="#5a4f43"/>
-              <rect x="202" y="118" width="56" height="44" rx="8" fill="#e8c98e"/>
-              <rect x="142" y="166" width="116" height="30" rx="8" fill="#5a4f43"/>
-              <rect x="142" y="204" width="80" height="10" rx="5" fill="#c9a15c"/>
-              <rect x="142" y="222" width="56" height="10" rx="5" fill="#5a4f43"/>
-              <rect x="184" y="42" width="32" height="6" rx="3" fill="#2c2722"/>
-              <circle cx="70" cy="210" r="6" fill="#c9a15c"/>
-              <circle cx="56" cy="120" r="4" fill="#c9a15c"/>
-              <circle cx="340" cy="200" r="5" fill="#c9a15c"/>
-            </svg>
+            <svg viewBox="0 0 800 600" role="img" aria-label="タブレットの卓一覧と会計の画面に、給料明細と出勤のカードが重なっている様子を表した図">
+              <defs><filter id="sh-pos" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#3b2a0c" flood-opacity=".24"/></filter></defs>
+              <rect width="800" height="600" fill="#f6efe2"/>
+              <circle cx="130" cy="110" r="210" fill="#f0e5d0"/>
+              <circle cx="694" cy="88" r="46" fill="#e8c98e"/><circle cx="712" cy="74" r="40" fill="#f6efe2"/>
+              <g fill="#d9b673"><circle cx="604" cy="46" r="5"/><circle cx="752" cy="178" r="4"/><circle cx="70" cy="330" r="5"/></g>
+              <g filter="url(#sh-pos)"><rect x="140" y="76" width="520" height="336" rx="32" fill="#1d1a17"/></g>
+              <rect x="158" y="94" width="484" height="300" rx="18" fill="#2a2520"/>
+              <text x="182" y="138" font-size="22" font-weight="900" fill="#e8c98e">卓一覧</text>
+              <rect x="178" y="156" width="214" height="58" rx="14" fill="#3a332c" stroke="#c9a15c" stroke-width="3"/>
+              <text x="198" y="193" font-size="22" fill="#fff">卓 1</text>
+              <rect x="278" y="179" width="96" height="12" rx="6" fill="#5a4f43"/>
+              <rect x="278" y="179" width="68" height="12" rx="6" fill="#e8c98e"/>
+              <rect x="178" y="224" width="214" height="58" rx="14" fill="#3a332c"/>
+              <text x="198" y="261" font-size="22" fill="#fff">卓 2</text>
+              <rect x="278" y="247" width="96" height="12" rx="6" fill="#5a4f43"/>
+              <rect x="278" y="247" width="42" height="12" rx="6" fill="#e8c98e"/>
+              <rect x="178" y="292" width="214" height="58" rx="14" fill="#3a332c"/>
+              <text x="198" y="329" font-size="22" fill="#fff">卓 3</text>
+              <rect x="278" y="315" width="96" height="12" rx="6" fill="#5a4f43"/>
+              <rect x="278" y="315" width="20" height="12" rx="6" fill="#e8c98e"/>
+              <rect x="410" y="112" width="214" height="264" rx="16" fill="#f6efe2"/>
+              <text x="432" y="154" font-size="24" font-weight="900" fill="#1d1a17">会計</text>
+              <rect x="432" y="176" width="96" height="10" rx="5" fill="#d8ccb6"/>
+              <rect x="562" y="176" width="40" height="10" rx="5" fill="#d8ccb6"/>
+              <rect x="432" y="202" width="74" height="10" rx="5" fill="#d8ccb6"/>
+              <rect x="562" y="202" width="40" height="10" rx="5" fill="#d8ccb6"/>
+              <rect x="432" y="228" width="88" height="10" rx="5" fill="#d8ccb6"/>
+              <rect x="562" y="228" width="40" height="10" rx="5" fill="#d8ccb6"/>
+              <rect x="432" y="254" width="170" height="2" fill="#e3d8c3"/>
+              <text x="432" y="292" font-size="20" fill="#6b5c45">合計</text>
+              <rect x="520" y="274" width="82" height="20" rx="10" fill="#b08537"/>
+              <rect x="432" y="316" width="170" height="44" rx="22" fill="#1d1a17"/>
+              <text x="517" y="345" font-size="20" text-anchor="middle" fill="#fff">会計する</text>
+              <g class="float d2"><g transform="rotate(-6 170 482)" filter="url(#sh-pos)">
+              <rect x="56" y="392" width="230" height="180" rx="22" fill="#fff"/>
+              <path d="M56 414a22 22 0 0 1 22-22h186a22 22 0 0 1 22 22v30H56z" fill="#b08537"/>
+              <text x="78" y="427" font-size="22" font-weight="900" fill="#fff">給料明細</text>
+              <rect x="78" y="464" width="92" height="10" rx="5" fill="#eadfca"/>
+              <rect x="220" y="464" width="44" height="10" rx="5" fill="#eadfca"/>
+              <rect x="78" y="488" width="70" height="10" rx="5" fill="#eadfca"/>
+              <rect x="220" y="488" width="44" height="10" rx="5" fill="#eadfca"/>
+              <rect x="78" y="512" width="84" height="10" rx="5" fill="#eadfca"/>
+              <rect x="220" y="512" width="44" height="10" rx="5" fill="#eadfca"/>
+              <rect x="78" y="540" width="60" height="12" rx="6" fill="#d8ccb6"/>
+              <rect x="186" y="536" width="78" height="20" rx="10" fill="#e8c98e"/>
+              </g></g>
+              <g class="float d3"><g transform="rotate(5 650 487)" filter="url(#sh-pos)">
+              <rect x="548" y="414" width="204" height="146" rx="22" fill="#fff"/>
+              <text x="570" y="453" font-size="22" font-weight="900" fill="#1d1a17">出勤</text>
+              <rect x="644" y="429" width="88" height="34" rx="17" fill="#f6efe2"/>
+              <text x="688" y="452" font-size="17" text-anchor="middle" fill="#8a6a2c">待機中</text>
+              <circle cx="594" cy="510" r="26" fill="#e8c98e" stroke="#fff" stroke-width="4"/>
+              <circle cx="594" cy="503" r="8" fill="#fff" opacity=".9"/>
+              <path d="M581 526a13 11 0 0 1 26 0z" fill="#fff" opacity=".9"/>
+              <circle cx="640" cy="510" r="26" fill="#c9a15c" stroke="#fff" stroke-width="4"/>
+              <circle cx="640" cy="503" r="8" fill="#fff" opacity=".9"/>
+              <path d="M627 526a13 11 0 0 1 26 0z" fill="#fff" opacity=".9"/>
+              <circle cx="686" cy="510" r="26" fill="#5a4f43" stroke="#fff" stroke-width="4"/>
+              <circle cx="686" cy="503" r="8" fill="#fff" opacity=".9"/>
+              <path d="M673 526a13 11 0 0 1 26 0z" fill="#fff" opacity=".9"/>
+              </g></g>
+              </svg>
           </figure>
           <div class="biz-text">
             <h3 class="biz-name" id="biz-pos-name">ULTIMA<span>総合店舗管理サービス</span></h3>
