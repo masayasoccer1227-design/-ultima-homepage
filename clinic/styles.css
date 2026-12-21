@@ -351,6 +351,34 @@ a:hover { color: var(--primary-dark); }
   color: var(--primary-dark);
   letter-spacing: .02em;
 }
+.price-kind {
+  margin-left: .3em;
+  font-size: .9375rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.price-tax {
+  display: inline-block;
+  margin-left: .7em;
+  padding: .15em .6em;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: .8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--muted);
+  vertical-align: .3em;
+}
+.price-scope {
+  margin: .7em 0 0;
+  padding-top: .9em;
+  border-top: 1px solid var(--line);
+  font-size: .9375rem;
+  line-height: 1.75;
+}
+.price-list + .note { margin-bottom: .4em; }
+.price-scope .nowrap { display: inline-block; }
 
 /* ---------- ご利用の流れ ---------- */
 .steps {
